@@ -3,7 +3,7 @@
 __pycache__/
 *.pyc
 .env
-
+recursos
 # Datos generados / temporales
 # (metas.xlsx se versiona porque es fuente del ETL; descomenta si no lo quieres)
 # 03_etl/metas.xlsx
