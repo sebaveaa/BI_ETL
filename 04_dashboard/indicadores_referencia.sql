@@ -63,7 +63,7 @@ meta AS (
 SELECT p.nb_producto, r.cod_annio,
        ROUND(r.ingreso::numeric, 2) AS ingreso_real,
        ROUND(me.meta::numeric, 2)   AS meta_ingreso,
-       ROUND(100.0 * r.ingreso / NULLIF(me.meta, 0), 1) AS pct_cumplimiento
+       ROUND((100.0 * r.ingreso / NULLIF(me.meta, 0))::numeric, 1) AS pct_cumplimiento
 FROM real r
 JOIN meta me       ON r.sk_dim_producto = me.sk_dim_producto AND r.cod_annio = me.cod_annio
 JOIN dim_producto p ON r.sk_dim_producto = p.sk_dim_producto

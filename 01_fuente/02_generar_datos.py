@@ -38,7 +38,7 @@ SCHEMA = "seguro_g30124802"
 
 # Rango de fechas de los datos (ver plan: "hoy" = 2026)
 FECHA_MIN = date(2022, 1, 1)
-FECHA_MAX = date(2025, 6, 30)   # inicio de contrato mas tardio
+FECHA_MAX = date(2026, 6, 30)   # inicio de contrato mas tardio (algunos siguen vigentes)
 HOY       = date(2026, 7, 5)
 
 # Volumenes

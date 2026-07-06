@@ -87,8 +87,9 @@ def transform(src):
     print("[TRANSFORM] construyendo dimensiones y hechos ...")
     dim, fact = {}, {}
 
-    # -- DIM_TIEMPO : rango completo 2022-01-01 .. 2026-12-31 ------------
-    fechas = pd.date_range("2022-01-01", "2026-12-31", freq="D")
+    # -- DIM_TIEMPO : rango completo 2022-01-01 .. 2027-12-31 ------------
+    # (cubre fecha_fin de contratos iniciados hasta mediados de 2026)
+    fechas = pd.date_range("2022-01-01", "2027-12-31", freq="D")
     dt = pd.DataFrame({"fecha_completa": fechas})
     dt["sk_dim_tiempo"] = dt["fecha_completa"].dt.year * 10000 + \
         dt["fecha_completa"].dt.month * 100 + dt["fecha_completa"].dt.day
