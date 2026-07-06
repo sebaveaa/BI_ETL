@@ -42,9 +42,9 @@ FECHA_MAX = date(2026, 6, 30)   # inicio de contrato mas tardio (algunos siguen 
 HOY       = date(2026, 7, 5)
 
 # Volumenes
-N_CLIENTES  = 50
-N_CONTRATOS = 400
-N_SINIESTROS = 150
+N_CLIENTES  = 120
+N_CONTRATOS = 1000
+N_SINIESTROS = 400
 
 random.seed(30124802)
 fake = Faker("es")
