@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Datos generados / temporales
+# (metas.xlsx se versiona porque es fuente del ETL; descomenta si no lo quieres)
+# 03_etl/metas.xlsx
+
+# Power BI temporales
+*.pbix.tmp
+
+# Dumps grandes (opcional: descomenta si no quieres versionar los .sql de datos)
+# entregables/*.sql
+
+# Archivos pesados / material de referencia ajeno a la solucion Python
+*.zip
+*.rar
+# Ejemplos de Pentaho (no usados: el ETL es en Python)
+*.ktr
+
+# SO
+Thumbs.db
+Desktop.ini
+.DS_Store
