@@ -1,0 +1,85 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "2a73916e00193fadf1c6",
+  "position": {
+    "x": 9.6062898326285069,
+    "y": 0,
+    "z": 0,
+    "height": 558.53713741140029,
+    "width": 584.611352671392,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seguro_dw_g30124802 dim_producto"
+                    }
+                  },
+                  "Property": "nb_producto"
+                }
+              },
+              "queryRef": "seguro_dw_g30124802 dim_producto.nb_producto",
+              "nativeQueryRef": "nb_producto",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "seguro_dw_g30124802 dim_producto"
+                        }
+                      },
+                      "Property": "nb_tipo_producto"
+                    }
+                  },
+                  "Function": 5
+                }
+              },
+              "queryRef": "CountNonNull(seguro_dw_g30124802 dim_producto.nb_tipo_producto)",
+              "nativeQueryRef": "Recuento de nb_tipo_producto"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "seguro_dw_g30124802 dim_producto"
+                      }
+                    },
+                    "Property": "nb_tipo_producto"
+                  }
+                },
+                "Function": 5
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

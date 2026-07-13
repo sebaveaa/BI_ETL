@@ -1,0 +1,77 @@
+table 'seguro_dw_g30124802 dim_cliente'
+	lineageTag: 4cbd91db-b96d-4d8c-af27-a640495e5171
+
+	column sk_dim_cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: 3972ecd3-3a9f-4dd2-833d-9b274b7d3656
+		summarizeBy: none
+		sourceColumn: sk_dim_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_cliente
+		dataType: string
+		lineageTag: d3e27bc3-eb7d-4035-8e8e-7479c585f428
+		summarizeBy: none
+		sourceColumn: cod_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_cliente
+		dataType: string
+		lineageTag: ced41cd0-ddfe-4459-8105-32c03129840e
+		summarizeBy: none
+		sourceColumn: nb_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column ci_rif
+		dataType: string
+		lineageTag: d40e423a-f857-446c-a2b6-d1a1cad4a52f
+		summarizeBy: none
+		sourceColumn: ci_rif
+
+		annotation SummarizationSetBy = Automatic
+
+	column telefono
+		dataType: string
+		lineageTag: e07b6db3-bc22-4eaa-963e-5e85bcd84d08
+		summarizeBy: none
+		sourceColumn: telefono
+
+		annotation SummarizationSetBy = Automatic
+
+	column direccion
+		dataType: string
+		lineageTag: b6a5097c-31a3-45d6-9a26-75354afe0ce1
+		summarizeBy: none
+		sourceColumn: direccion
+
+		annotation SummarizationSetBy = Automatic
+
+	column sexo
+		dataType: string
+		lineageTag: af850560-ded7-447f-b170-bc7a13a7b96c
+		summarizeBy: none
+		sourceColumn: sexo
+
+		annotation SummarizationSetBy = Automatic
+
+	column email
+		dataType: string
+		lineageTag: 85115db8-101d-4d28-9da7-19b7fcc06d67
+		summarizeBy: none
+		sourceColumn: email
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'seguro_dw_g30124802 dim_cliente' = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("localhost", "postgres"),
+				    seguro_dw_g30124802_dim_cliente = Origen{[Schema="seguro_dw_g30124802",Item="dim_cliente"]}[Data]
+				in
+				    seguro_dw_g30124802_dim_cliente
+

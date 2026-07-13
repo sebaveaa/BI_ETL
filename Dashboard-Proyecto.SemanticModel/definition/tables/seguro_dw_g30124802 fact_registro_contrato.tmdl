@@ -1,0 +1,114 @@
+table 'seguro_dw_g30124802 fact_registro_contrato'
+	lineageTag: 86ab1c75-f686-4973-aa9c-791c90808c10
+
+	column sk_dim_tiempo_fecha_inicio
+		dataType: int64
+		formatString: 0
+		lineageTag: 177d5f5a-2ca4-44a1-bd12-0474715ac1c2
+		summarizeBy: sum
+		sourceColumn: sk_dim_tiempo_fecha_inicio
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_tiempo_fecha_fin
+		dataType: int64
+		formatString: 0
+		lineageTag: 00937aab-ed0e-4c62-b128-4845f1fcdbd3
+		summarizeBy: none
+		sourceColumn: sk_dim_tiempo_fecha_fin
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: d6c39e81-e406-4922-b9d3-7d9b41c035c1
+		summarizeBy: none
+		sourceColumn: sk_dim_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_contrato
+		dataType: int64
+		formatString: 0
+		lineageTag: f720eb45-8b2d-4ca3-b8d4-bff4cc42f1ae
+		summarizeBy: none
+		sourceColumn: sk_dim_contrato
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_producto
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a1b3e8d-c4ad-414c-8b64-b7609c73f560
+		summarizeBy: none
+		sourceColumn: sk_dim_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_estado_contrato
+		dataType: int64
+		formatString: 0
+		lineageTag: 6adcb637-ee4e-4b22-a3ae-8cd2cdab25df
+		summarizeBy: none
+		sourceColumn: sk_dim_estado_contrato
+
+		annotation SummarizationSetBy = Automatic
+
+	column monto
+		dataType: double
+		lineageTag: 66bff547-e543-4200-88f9-64ac5f66a1a2
+		summarizeBy: sum
+		sourceColumn: monto
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 07921cb3-5e87-4d54-96c0-c67d53ef89ac
+		summarizeBy: sum
+		sourceColumn: cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: 93002da9-f7fe-4fab-bac7-d2397132e667
+		summarizeBy: sum
+		sourceColumn: cantidad_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_producto
+		dataType: int64
+		formatString: 0
+		lineageTag: ceea6624-5a6c-4ec3-92e5-bf6cdb919027
+		summarizeBy: sum
+		sourceColumn: cantidad_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_contrato
+		dataType: int64
+		formatString: 0
+		lineageTag: d24aee0b-5843-4bf0-a48e-2d7e0a7f8c54
+		summarizeBy: sum
+		sourceColumn: cantidad_contrato
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'seguro_dw_g30124802 fact_registro_contrato' = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("localhost", "postgres"),
+				    seguro_dw_g30124802_fact_registro_contrato = Origen{[Schema="seguro_dw_g30124802",Item="fact_registro_contrato"]}[Data]
+				in
+				    seguro_dw_g30124802_fact_registro_contrato
+
+	annotation PBI_ResultType = Table
+

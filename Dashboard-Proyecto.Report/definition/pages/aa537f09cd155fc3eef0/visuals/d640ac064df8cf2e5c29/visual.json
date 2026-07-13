@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "d640ac064df8cf2e5c29",
+  "position": {
+    "x": 706.74846625766872,
+    "y": 624.40883912085292,
+    "z": 3000,
+    "height": 96.062898326285065,
+    "width": 559.90946453034724,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seguro_dw_g30124802 dim_tiempo"
+                    }
+                  },
+                  "Property": "cod_annio"
+                }
+              },
+              "queryRef": "seguro_dw_g30124802 dim_tiempo.cod_annio",
+              "nativeQueryRef": "cod_annio",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Between'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

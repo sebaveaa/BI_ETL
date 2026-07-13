@@ -1,0 +1,75 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "62cb12562aa29a5f5582",
+  "position": {
+    "x": 8.2339627136815761,
+    "y": 0,
+    "z": 0,
+    "height": 359.54970516409554,
+    "width": 631.27047471558751,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seguro_dw_g30124802 dim_estado_contrato"
+                    }
+                  },
+                  "Property": "descrip_estado"
+                }
+              },
+              "queryRef": "seguro_dw_g30124802 dim_estado_contrato.descrip_estado",
+              "nativeQueryRef": "descrip_estado",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Cantidad Contratos"
+                }
+              },
+              "queryRef": "_Medidas.Cantidad Contratos",
+              "nativeQueryRef": "Cantidad Contratos"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Medidas"
+                  }
+                },
+                "Property": "Cantidad Contratos"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

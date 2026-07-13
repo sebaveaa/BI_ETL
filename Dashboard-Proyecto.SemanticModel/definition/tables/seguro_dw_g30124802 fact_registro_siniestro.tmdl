@@ -1,0 +1,114 @@
+table 'seguro_dw_g30124802 fact_registro_siniestro'
+	lineageTag: 0ed203e1-15ea-4f65-b5ab-03df08344752
+
+	column sk_fecha_siniestro
+		dataType: int64
+		formatString: 0
+		lineageTag: b5ad0a17-e5b1-4a38-b749-5d7e7322ab7f
+		summarizeBy: sum
+		sourceColumn: sk_fecha_siniestro
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_fecha_respuesta
+		dataType: int64
+		formatString: 0
+		lineageTag: ea05236a-1def-4178-9318-81aa2f39c7b1
+		summarizeBy: none
+		sourceColumn: sk_fecha_respuesta
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: 71d2e19a-e0da-4872-bc07-cb358eaea5d2
+		summarizeBy: none
+		sourceColumn: sk_dim_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_contrato
+		dataType: int64
+		formatString: 0
+		lineageTag: f4742307-0f4e-4a03-a070-e5c552d4f1f9
+		summarizeBy: none
+		sourceColumn: sk_dim_contrato
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_sucursal
+		dataType: int64
+		formatString: 0
+		lineageTag: a5170169-15af-47fc-b4d3-62d39a309715
+		summarizeBy: none
+		sourceColumn: sk_dim_sucursal
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_producto
+		dataType: int64
+		formatString: 0
+		lineageTag: 4066d69b-b7cd-48d7-9d9f-3a2522e53149
+		summarizeBy: none
+		sourceColumn: sk_dim_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_siniestro
+		dataType: int64
+		formatString: 0
+		lineageTag: cab8fd89-6a73-4803-8ad0-d559ca0aa79d
+		summarizeBy: none
+		sourceColumn: sk_dim_siniestro
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ef7dd3b-8d48-4729-a3e3-f61b23ea8daf
+		summarizeBy: sum
+		sourceColumn: cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column monto_reconocido
+		dataType: double
+		lineageTag: 7b8b4612-629f-4b6b-a596-0968e9302464
+		summarizeBy: sum
+		sourceColumn: monto_reconocido
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column monto_solicitado
+		dataType: double
+		lineageTag: 1c72d68e-d4be-4e8c-88cd-0dc75b25bd1a
+		summarizeBy: sum
+		sourceColumn: monto_solicitado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column id_rechazo
+		dataType: string
+		lineageTag: e9134155-766e-42f6-9dda-26dce221f004
+		summarizeBy: none
+		sourceColumn: id_rechazo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'seguro_dw_g30124802 fact_registro_siniestro' = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("localhost", "postgres"),
+				    seguro_dw_g30124802_fact_registro_siniestro = Origen{[Schema="seguro_dw_g30124802",Item="fact_registro_siniestro"]}[Data]
+				in
+				    seguro_dw_g30124802_fact_registro_siniestro
+
+	annotation PBI_ResultType = Table
+

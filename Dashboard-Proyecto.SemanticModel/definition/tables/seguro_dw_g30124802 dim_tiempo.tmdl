@@ -1,0 +1,90 @@
+table 'seguro_dw_g30124802 dim_tiempo'
+	lineageTag: 4178857e-0633-4ead-89b1-d2f40a21a95b
+
+	column sk_dim_tiempo
+		dataType: int64
+		formatString: 0
+		lineageTag: 8dd2be6b-e498-4562-b7cd-8565a139cdaf
+		summarizeBy: none
+		sourceColumn: sk_dim_tiempo
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_annio
+		dataType: int64
+		formatString: 0
+		lineageTag: 26f07cc1-5102-41fe-9c01-976e17929750
+		summarizeBy: sum
+		sourceColumn: cod_annio
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_mes
+		dataType: int64
+		formatString: 0
+		lineageTag: bdc59fa7-8ea4-463d-ab8b-12c63d3b53ba
+		summarizeBy: sum
+		sourceColumn: cod_mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_dia
+		dataType: int64
+		formatString: 0
+		lineageTag: f406770b-dc5f-4f8a-a951-2a08e92b8bf1
+		summarizeBy: sum
+		sourceColumn: cod_dia
+
+		annotation SummarizationSetBy = Automatic
+
+	column desc_mes
+		dataType: string
+		lineageTag: 5de94462-9ae3-45e8-a9d3-960c74663aa9
+		summarizeBy: none
+		sourceColumn: desc_mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column desc_trimestre
+		dataType: string
+		lineageTag: cfdccc01-c94b-4889-a14f-ba112ffc66be
+		summarizeBy: none
+		sourceColumn: desc_trimestre
+
+		annotation SummarizationSetBy = Automatic
+
+	column desc_semestre
+		dataType: string
+		lineageTag: 41b53f5d-4242-45ae-bb1a-80b9e89b3c46
+		summarizeBy: none
+		sourceColumn: desc_semestre
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_completa
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e8410500-d51b-41a3-9147-7aaa4cc73149
+		summarizeBy: none
+		sourceColumn: fecha_completa
+
+		variation Variación
+			isDefault
+			relationship: b5a2bd8c-4d39-4e81-b206-4d8b6186d887
+			defaultHierarchy: LocalDateTable_eadf3c52-673e-4868-b76e-d48f474a1f68.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition 'seguro_dw_g30124802 dim_tiempo' = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("localhost", "postgres"),
+				    seguro_dw_g30124802_dim_tiempo = Origen{[Schema="seguro_dw_g30124802",Item="dim_tiempo"]}[Data]
+				in
+				    seguro_dw_g30124802_dim_tiempo
+
+	annotation PBI_ResultType = Table
+

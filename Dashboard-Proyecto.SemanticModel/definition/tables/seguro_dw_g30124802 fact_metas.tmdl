@@ -1,0 +1,87 @@
+table 'seguro_dw_g30124802 fact_metas'
+	lineageTag: 3e759d31-dc86-4685-acb9-65218459a83c
+
+	column sk_dim_fecha_inicio_meta
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ebf4dba-8322-4146-9b5a-a1faa39b3278
+		summarizeBy: sum
+		sourceColumn: sk_dim_fecha_inicio_meta
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_fecha_fin_meta
+		dataType: int64
+		formatString: 0
+		lineageTag: ff0503f7-eec3-493a-8fbd-da43881a7b8e
+		summarizeBy: none
+		sourceColumn: sk_dim_fecha_fin_meta
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: fe693d10-0858-4bf0-9c0c-c87dfb83073b
+		summarizeBy: none
+		sourceColumn: sk_dim_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_producto
+		dataType: int64
+		formatString: 0
+		lineageTag: de3ea642-c9aa-43bd-bd31-ebe1eaf5ae46
+		summarizeBy: none
+		sourceColumn: sk_dim_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_contrato
+		dataType: int64
+		formatString: 0
+		lineageTag: 57c88603-a066-4d25-b65b-95832f0fc6f9
+		summarizeBy: none
+		sourceColumn: sk_dim_contrato
+
+		annotation SummarizationSetBy = Automatic
+
+	column monto_meta_ingreso
+		dataType: double
+		lineageTag: 1043e55e-70e2-4872-9ca6-4027798d0fb4
+		summarizeBy: sum
+		sourceColumn: monto_meta_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column meta_renovacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 83cfdbaf-78f7-45cc-bf93-0e7cec302481
+		summarizeBy: sum
+		sourceColumn: meta_renovacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column meta_asegurados
+		dataType: int64
+		formatString: 0
+		lineageTag: 338e8c24-bb00-40c7-99fb-391b07d4cfc3
+		summarizeBy: sum
+		sourceColumn: meta_asegurados
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'seguro_dw_g30124802 fact_metas' = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("localhost", "postgres"),
+				    seguro_dw_g30124802_fact_metas = Origen{[Schema="seguro_dw_g30124802",Item="fact_metas"]}[Data]
+				in
+				    seguro_dw_g30124802_fact_metas
+
+	annotation PBI_ResultType = Table
+

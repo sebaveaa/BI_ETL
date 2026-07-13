@@ -1,0 +1,45 @@
+table 'seguro_dw_g30124802 dim_evaluacion_servicio'
+	lineageTag: 40c67549-3d22-45b7-80e1-46a1463e6351
+
+	column sk_dim_evaluacion
+		dataType: int64
+		formatString: 0
+		lineageTag: e300c79e-7315-491a-b0e0-c614d74dc18d
+		summarizeBy: none
+		sourceColumn: sk_dim_evaluacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_evaluacion
+		dataType: string
+		lineageTag: ab1c3ac2-f86d-4e9c-bcda-6cf19a833142
+		summarizeBy: none
+		sourceColumn: cod_evaluacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_descrip
+		dataType: string
+		lineageTag: 11c641b1-56af-464e-8c3e-39376c29b88c
+		summarizeBy: none
+		sourceColumn: nb_descrip
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_estrellas = VALUE('seguro_dw_g30124802 dim_evaluacion_servicio'[cod_evaluacion])
+		lineageTag: a9263383-ad28-473d-b826-ecb4f577e774
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'seguro_dw_g30124802 dim_evaluacion_servicio' = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("localhost", "postgres"),
+				    seguro_dw_g30124802_dim_evaluacion_servicio = Origen{[Schema="seguro_dw_g30124802",Item="dim_evaluacion_servicio"]}[Data]
+				in
+				    seguro_dw_g30124802_dim_evaluacion_servicio
+

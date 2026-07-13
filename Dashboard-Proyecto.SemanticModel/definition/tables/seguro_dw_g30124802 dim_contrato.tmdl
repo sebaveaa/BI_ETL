@@ -1,0 +1,37 @@
+table 'seguro_dw_g30124802 dim_contrato'
+	lineageTag: 91a14030-00ea-4ae4-849f-6ce4c2f0c844
+
+	column sk_dim_contrato
+		dataType: int64
+		formatString: 0
+		lineageTag: bdef81a2-7c25-49a9-86f2-304ebafa12eb
+		summarizeBy: none
+		sourceColumn: sk_dim_contrato
+
+		annotation SummarizationSetBy = Automatic
+
+	column nro_contrato
+		dataType: string
+		lineageTag: 9e06cbd6-dba8-4740-86c1-6559cedd8ddf
+		summarizeBy: none
+		sourceColumn: nro_contrato
+
+		annotation SummarizationSetBy = Automatic
+
+	column descrip_contrato
+		dataType: string
+		lineageTag: a1502401-0011-43a0-9077-bdc55006405a
+		summarizeBy: none
+		sourceColumn: descrip_contrato
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'seguro_dw_g30124802 dim_contrato' = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("localhost", "postgres"),
+				    seguro_dw_g30124802_dim_contrato = Origen{[Schema="seguro_dw_g30124802",Item="dim_contrato"]}[Data]
+				in
+				    seguro_dw_g30124802_dim_contrato
+

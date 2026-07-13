@@ -1,0 +1,69 @@
+table 'seguro_dw_g30124802 fact_evaluacion_servicio'
+	lineageTag: 2d65e4c3-0067-45c4-b042-9671a32b218e
+
+	column sk_dim_cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: 4fff0104-9ef4-4ba1-87d2-ebce48beed29
+		summarizeBy: none
+		sourceColumn: sk_dim_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_producto
+		dataType: int64
+		formatString: 0
+		lineageTag: 5bc812a4-fea7-43c7-9658-edd14c627de3
+		summarizeBy: none
+		sourceColumn: sk_dim_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_evaluacion_servicio
+		dataType: int64
+		formatString: 0
+		lineageTag: 66c70480-2a5c-4cb1-8bc2-b5c1fd88515e
+		summarizeBy: none
+		sourceColumn: sk_dim_evaluacion_servicio
+
+		annotation SummarizationSetBy = Automatic
+
+	column sk_dim_tiempo
+		dataType: int64
+		formatString: 0
+		lineageTag: 12422061-6b96-45b5-850a-742a6b21cbde
+		summarizeBy: none
+		sourceColumn: sk_dim_tiempo
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 573826b2-03c9-4407-8e50-cb50204d5f2d
+		summarizeBy: sum
+		sourceColumn: cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column recomienda_amigo
+		dataType: double
+		lineageTag: c4c4a4af-528a-4c5a-88e9-f143857bc63d
+		summarizeBy: sum
+		sourceColumn: recomienda_amigo
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'seguro_dw_g30124802 fact_evaluacion_servicio' = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("localhost", "postgres"),
+				    seguro_dw_g30124802_fact_evaluacion_servicio = Origen{[Schema="seguro_dw_g30124802",Item="fact_evaluacion_servicio"]}[Data]
+				in
+				    seguro_dw_g30124802_fact_evaluacion_servicio
+
+	annotation PBI_ResultType = Table
+

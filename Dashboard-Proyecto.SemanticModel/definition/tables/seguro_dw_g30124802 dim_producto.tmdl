@@ -1,0 +1,72 @@
+table 'seguro_dw_g30124802 dim_producto'
+	lineageTag: c4093801-1070-4021-a171-49b8f4e57b07
+
+	column sk_dim_producto
+		dataType: int64
+		formatString: 0
+		lineageTag: c618d7e2-2ecc-4bef-918f-cacce171327c
+		summarizeBy: none
+		sourceColumn: sk_dim_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_producto
+		dataType: string
+		lineageTag: 2e31ec9f-0591-4ae3-bd78-67e3c29a0c7d
+		summarizeBy: none
+		sourceColumn: cod_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_producto
+		dataType: string
+		lineageTag: 666fffda-90dc-42ea-8041-f5e5d2e833f2
+		summarizeBy: none
+		sourceColumn: nb_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column descrip_producto
+		dataType: string
+		lineageTag: 36ad3c34-8b52-4d8c-9920-245e0a31b39b
+		summarizeBy: none
+		sourceColumn: descrip_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_tipo_producto
+		dataType: string
+		lineageTag: 8d704082-e46a-436b-875a-3fbc9f1953e5
+		summarizeBy: none
+		sourceColumn: cod_tipo_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_tipo_producto
+		dataType: string
+		lineageTag: 9d2ba2c6-00f5-49b4-9656-1ce3154e3e8a
+		summarizeBy: none
+		sourceColumn: nb_tipo_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column calificacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 917a9566-6056-428a-945f-a4a7833bef47
+		summarizeBy: sum
+		sourceColumn: calificacion
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'seguro_dw_g30124802 dim_producto' = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("localhost", "postgres"),
+				    seguro_dw_g30124802_dim_producto = Origen{[Schema="seguro_dw_g30124802",Item="dim_producto"]}[Data]
+				in
+				    seguro_dw_g30124802_dim_producto
+
+	annotation PBI_ResultType = Table
+

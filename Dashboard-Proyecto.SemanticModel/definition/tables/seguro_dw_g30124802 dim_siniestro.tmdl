@@ -1,0 +1,39 @@
+table 'seguro_dw_g30124802 dim_siniestro'
+	lineageTag: 005f4e18-0752-4f08-b6cf-6733d5faba08
+
+	column sk_dim_siniestro
+		dataType: int64
+		formatString: 0
+		lineageTag: 87089431-5ac4-4026-abb1-3fd5bdd84aa4
+		summarizeBy: none
+		sourceColumn: sk_dim_siniestro
+
+		annotation SummarizationSetBy = Automatic
+
+	column nro_siniestro
+		dataType: string
+		lineageTag: 4f04991b-6c92-4f35-8421-278dc9b838b4
+		summarizeBy: none
+		sourceColumn: nro_siniestro
+
+		annotation SummarizationSetBy = Automatic
+
+	column descrip_siniestro
+		dataType: string
+		lineageTag: 340f4706-0222-419a-827d-9a635561ee5c
+		summarizeBy: none
+		sourceColumn: descrip_siniestro
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'seguro_dw_g30124802 dim_siniestro' = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("localhost", "postgres"),
+				    seguro_dw_g30124802_dim_siniestro = Origen{[Schema="seguro_dw_g30124802",Item="dim_siniestro"]}[Data]
+				in
+				    seguro_dw_g30124802_dim_siniestro
+
+	annotation PBI_ResultType = Table
+

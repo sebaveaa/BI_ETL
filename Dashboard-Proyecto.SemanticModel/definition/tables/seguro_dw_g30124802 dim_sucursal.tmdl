@@ -1,0 +1,71 @@
+table 'seguro_dw_g30124802 dim_sucursal'
+	lineageTag: 47ac0f43-bb25-445d-a8ed-3249a0802d4c
+
+	column sk_dim_sucursal
+		dataType: int64
+		formatString: 0
+		lineageTag: 90b53302-084b-4a37-b314-93efd4764bcc
+		summarizeBy: none
+		sourceColumn: sk_dim_sucursal
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_sucursal
+		dataType: string
+		lineageTag: d48b0905-ba7a-4ee6-824e-4a25927a1498
+		summarizeBy: none
+		sourceColumn: cod_sucursal
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_sucursal
+		dataType: string
+		lineageTag: 9ed95cd8-2746-4929-9cce-f0f932a87fc0
+		summarizeBy: none
+		sourceColumn: nb_sucursal
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_ciudad
+		dataType: string
+		lineageTag: d5db0a3a-3210-4df1-909c-504f2c86e697
+		summarizeBy: none
+		sourceColumn: cod_ciudad
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_ciudad
+		dataType: string
+		lineageTag: 3d5f5bac-db39-4401-a738-a6ceac1590b4
+		summarizeBy: none
+		sourceColumn: nb_ciudad
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_pais
+		dataType: string
+		lineageTag: f42a872e-c6a2-473f-ac9a-07a72931d5d2
+		summarizeBy: none
+		sourceColumn: cod_pais
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_pais
+		dataType: string
+		lineageTag: 8b284ece-3f35-4852-b777-3729c1eefc42
+		summarizeBy: none
+		sourceColumn: nb_pais
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'seguro_dw_g30124802 dim_sucursal' = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("localhost", "postgres"),
+				    seguro_dw_g30124802_dim_sucursal = Origen{[Schema="seguro_dw_g30124802",Item="dim_sucursal"]}[Data]
+				in
+				    seguro_dw_g30124802_dim_sucursal
+
+	annotation PBI_ResultType = Table
+
