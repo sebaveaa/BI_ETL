@@ -1,0 +1,141 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "a1e047029cb5880d9bee",
+  "position": {
+    "x": 790.90909090909088,
+    "y": 0,
+    "z": 6000,
+    "height": 346.36363636363632,
+    "width": 489.09090909090907,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+                    }
+                  },
+                  "Property": "nb_descrip"
+                }
+              },
+              "queryRef": "seguro_dw_g30124802 dim_evaluacion_servicio.nb_descrip",
+              "nativeQueryRef": "nb_descrip",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seguro_dw_g30124802 dim_producto"
+                    }
+                  },
+                  "Property": "nb_producto"
+                }
+              },
+              "queryRef": "seguro_dw_g30124802 dim_producto.nb_producto",
+              "nativeQueryRef": "Producto",
+              "active": true,
+              "displayName": "Producto"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "seguro_dw_g30124802 fact_evaluacion_servicio"
+                        }
+                      },
+                      "Property": "cantidad"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(seguro_dw_g30124802 fact_evaluacion_servicio.cantidad)",
+              "nativeQueryRef": "Suma de cantidad"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "seguro_dw_g30124802 dim_producto"
+                  }
+                },
+                "Property": "nb_producto"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "expansionStates": [
+      {
+        "roles": [
+          "Rows"
+        ],
+        "levels": [
+          {
+            "queryRefs": [
+              "seguro_dw_g30124802 dim_producto.nb_producto"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seguro_dw_g30124802 dim_producto"
+                    }
+                  },
+                  "Property": "nb_producto"
+                }
+              }
+            ],
+            "isPinned": true
+          }
+        ],
+        "root": {
+          "children": [
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Accidentes Personales'"
+                  }
+                }
+              ],
+              "isToggled": true
+            }
+          ]
+        }
+      }
+    ],
+    "drillFilterOtherVisuals": true
+  }
+}
