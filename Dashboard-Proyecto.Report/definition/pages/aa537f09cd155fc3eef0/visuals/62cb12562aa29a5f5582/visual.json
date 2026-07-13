@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "62cb12562aa29a5f5582",
   "position": {
-    "x": 8.2339627136815761,
-    "y": 0,
+    "x": 0,
+    "y": 359.71469329529248,
     "z": 0,
-    "height": 359.54970516409554,
-    "width": 631.27047471558751,
+    "height": 359.71469329529248,
+    "width": 629.95720399429388,
     "tabOrder": 0
   },
   "visual": {
@@ -71,5 +71,37 @@
       }
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b13e667f8dd11c9ec83d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "seguro_dw_g30124802 dim_estado_contrato"
+              }
+            },
+            "Property": "descrip_estado"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "7e55f13779e9ddb1e0ed",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Cantidad Contratos"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

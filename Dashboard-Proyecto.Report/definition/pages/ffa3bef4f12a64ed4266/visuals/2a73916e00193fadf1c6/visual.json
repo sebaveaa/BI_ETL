@@ -51,7 +51,8 @@
                 }
               },
               "queryRef": "CountNonNull(seguro_dw_g30124802 dim_producto.nb_tipo_producto)",
-              "nativeQueryRef": "Recuento de nb_tipo_producto"
+              "nativeQueryRef": "Cantidad de Productos por Tipo de Producto",
+              "displayName": "Cantidad de Productos por Tipo de Producto"
             }
           ]
         }
@@ -81,5 +82,42 @@
       }
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "985d115d6d47ec806c1c",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "seguro_dw_g30124802 dim_producto"
+                  }
+                },
+                "Property": "nb_tipo_producto"
+              }
+            },
+            "Function": 5
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "68605f7e9e3e220eb77f",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "seguro_dw_g30124802 dim_producto"
+              }
+            },
+            "Property": "nb_producto"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }
