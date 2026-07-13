@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "71189ab35db11c66a7da",
   "position": {
-    "x": 594.44444444444446,
+    "x": 594.21764250402043,
     "y": 0,
     "z": 1000,
-    "height": 558.88888888888891,
-    "width": 685.55555555555554,
+    "height": 558.53713741140029,
+    "width": 686.16355947346472,
     "tabOrder": 1000
   },
   "visual": {
@@ -27,9 +27,8 @@
                 }
               },
               "queryRef": "seguro_dw_g30124802 dim_producto.nb_producto",
-              "nativeQueryRef": "tipo de producto",
-              "active": true,
-              "displayName": "tipo de producto"
+              "nativeQueryRef": "nb_producto",
+              "active": true
             }
           ]
         },
@@ -47,8 +46,7 @@
                 }
               },
               "queryRef": "_Medidas.% Femenino",
-              "nativeQueryRef": "Porcentaje de clientes Femeninos",
-              "displayName": "Porcentaje de clientes Femeninos"
+              "nativeQueryRef": "% Femenino"
             }
           ]
         }

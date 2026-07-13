@@ -1,0 +1,132 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "47d90fa62172abd58e1f",
+  "position": {
+    "x": 497.01169577152882,
+    "y": 77.480910747652771,
+    "z": 1,
+    "height": 432.75923320030455,
+    "width": 616.06772935938545,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+                    }
+                  },
+                  "Property": "nb_descrip"
+                }
+              },
+              "queryRef": "seguro_dw_g30124802 dim_evaluacion_servicio.nb_descrip",
+              "nativeQueryRef": "nb_descrip",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seguro_dw_g30124802 dim_producto"
+                    }
+                  },
+                  "Property": "nb_producto"
+                }
+              },
+              "queryRef": "seguro_dw_g30124802 dim_producto.nb_producto",
+              "nativeQueryRef": "nb_producto",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+                        }
+                      },
+                      "Property": "cod_evaluacion"
+                    }
+                  },
+                  "Function": 3
+                }
+              },
+              "queryRef": "Min(seguro_dw_g30124802 dim_evaluacion_servicio.cod_evaluacion)",
+              "nativeQueryRef": "Primera fecha: cod_evaluacion"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "3d1d0a72b3b12304f4fe",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "seguro_dw_g30124802 dim_producto"
+              }
+            },
+            "Property": "nb_producto"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "498ae4db05534bf79b6a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+              }
+            },
+            "Property": "nb_descrip"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "6220fb065f2854993324",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+                  }
+                },
+                "Property": "cod_evaluacion"
+              }
+            },
+            "Function": 3
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

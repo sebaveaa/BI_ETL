@@ -32,7 +32,7 @@ CONFIG = {
     "port":     os.getenv("PGPORT", "5432"),
     "database": os.getenv("PGDATABASE", "postgres"),
     "user":     os.getenv("PGUSER", "postgres"),
-    "password": os.getenv("PGPASSWORD", "postgres"),
+    "password": os.getenv("PGPASSWORD", "Andy.2015"),
 }
 SCHEMA = "seguro_g30124802"
 

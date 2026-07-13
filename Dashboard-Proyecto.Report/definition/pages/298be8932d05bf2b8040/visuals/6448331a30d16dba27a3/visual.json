@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "6448331a30d16dba27a3",
   "position": {
-    "x": 10,
+    "x": 10.599434391231215,
     "y": 0,
     "z": 0,
-    "height": 280,
-    "width": 280,
+    "height": 411.86373634498437,
+    "width": 377.03702334522467,
     "tabOrder": 0
   },
   "visual": {
@@ -45,6 +45,23 @@
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Medidas"
+                  }
+                },
+                "Property": "Promedio Estrellas"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
       }
     },
     "drillFilterOtherVisuals": true
