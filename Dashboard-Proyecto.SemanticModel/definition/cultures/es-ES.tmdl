@@ -608,7 +608,7 @@ cultureInfo es-ES
 			          }
 			        },
 			        {
-			          "Producto": {
+			          "tipo de producto": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -618,7 +618,7 @@ cultureInfo es-ES
 			          }
 			        },
 			        {
-			          "tipo de producto": {
+			          "Producto": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -804,6 +804,16 @@ cultureInfo es-ES
 			            "Type": "Noun",
 			            "State": "Generated",
 			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Tipo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -2644,6 +2654,16 @@ cultureInfo es-ES
 			          "cantidad siniestros": {
 			            "State": "Generated"
 			          }
+			        },
+			        {
+			          "Cantidad de siniestros": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -2674,6 +2694,48 @@ cultureInfo es-ES
 			      "Terms": [
 			        {
 			          "promedio estrellas": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "seguro_dw_g30124802_fact_registro_contrato.recuento_de_sk_dim_estado_contrato_para_activo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualProperty": "Recuento de sk_dim_estado_contrato para Activo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "recuento de sk_dim_estado_contrato para activo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Total de Contratos Activos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "seguro_dw_g30124802_fact_registro_contrato.recuento_de_sk_dim_estado_contrato_para_activo_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualProperty": "Recuento de sk_dim_estado_contrato para Activo 2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "recuento de sk_dim_estado_contrato para activo 2": {
 			            "State": "Generated"
 			          }
 			        }
@@ -3922,6 +3984,72 @@ cultureInfo es-ES
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "seguro_dw_g30124802_dim_clientes_have_seguro_dw_g30124802_fact_evaluacion_servicios"
+			        }
+			      ]
+			    },
+			    "seguro_dw_g30124802_fact_registro_contrato_has_recuento_de_sk_dim_estado_contrato_para_activo_2": {
+			      "Binding": {
+			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "seguro_dw_g30124802_fact_registro_contrato": {
+			          "Target": {
+			            "Entity": "seguro_dw_g30124802_fact_registro_contrato"
+			          }
+			        },
+			        "seguro_dw_g30124802_fact_registro_contrato.recuento_de_sk_dim_estado_contrato_para_activo_2": {
+			          "Target": {
+			            "Entity": "seguro_dw_g30124802_fact_registro_contrato.recuento_de_sk_dim_estado_contrato_para_activo_2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "seguro_dw_g30124802_fact_registro_contrato"
+			            },
+			            "Object": {
+			              "Role": "seguro_dw_g30124802_fact_registro_contrato.recuento_de_sk_dim_estado_contrato_para_activo_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "seguro_dw_g30124802_fact_registro_contratos_have_recuento_de_sk_dim_estado_contrato_para_activo_2"
+			        }
+			      ]
+			    },
+			    "seguro_dw_g30124802_fact_registro_contrato_has_recuento_de_sk_dim_estado_contrato_para_activo": {
+			      "Binding": {
+			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "seguro_dw_g30124802_fact_registro_contrato": {
+			          "Target": {
+			            "Entity": "seguro_dw_g30124802_fact_registro_contrato"
+			          }
+			        },
+			        "seguro_dw_g30124802_fact_registro_contrato.recuento_de_sk_dim_estado_contrato_para_activo": {
+			          "Target": {
+			            "Entity": "seguro_dw_g30124802_fact_registro_contrato.recuento_de_sk_dim_estado_contrato_para_activo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "seguro_dw_g30124802_fact_registro_contrato"
+			            },
+			            "Object": {
+			              "Role": "seguro_dw_g30124802_fact_registro_contrato.recuento_de_sk_dim_estado_contrato_para_activo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "seguro_dw_g30124802_fact_registro_contratos_have_recuento_de_sk_dim_estado_contrato_para_activo"
 			        }
 			      ]
 			    },

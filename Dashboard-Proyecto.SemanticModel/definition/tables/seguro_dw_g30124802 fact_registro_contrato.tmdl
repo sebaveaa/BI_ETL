@@ -1,6 +1,42 @@
 table 'seguro_dw_g30124802 fact_registro_contrato'
 	lineageTag: 86ab1c75-f686-4973-aa9c-791c90808c10
 
+	measure 'Recuento de sk_dim_estado_contrato para Activo' =
+			
+			CALCULATE(
+				COUNTA('seguro_dw_g30124802 fact_registro_contrato'[sk_dim_estado_contrato]),
+				'seguro_dw_g30124802 dim_estado_contrato'[descrip_estado]
+					IN { "Activo" }
+			)
+		formatString: 0
+		lineageTag: d1ff1f39-52eb-45e7-9af7-697a421c2387
+
+		extendedProperty MeasureTemplate =
+				{
+				  "version": 0,
+				  "daxTemplateName": "FilteredMeasure"
+				}
+
+		changedProperty = FormatString
+
+	measure 'Recuento de sk_dim_estado_contrato para Activo 2' =
+			
+			CALCULATE(
+				COUNTA('seguro_dw_g30124802 fact_registro_contrato'[sk_dim_estado_contrato]),
+				'seguro_dw_g30124802 dim_estado_contrato'[descrip_estado]
+					IN { "Activo" }
+			)
+		formatString: 0
+		lineageTag: f0566cec-d2e9-4091-ab2c-94357cdaf369
+
+		extendedProperty MeasureTemplate =
+				{
+				  "version": 0,
+				  "daxTemplateName": "FilteredMeasure"
+				}
+
+		changedProperty = FormatString
+
 	column sk_dim_tiempo_fecha_inicio
 		dataType: int64
 		formatString: 0

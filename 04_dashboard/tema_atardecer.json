@@ -1,0 +1,46 @@
+{
+  "name": "Atardecer Mostaza (Sunset Mustard)",
+  "dataColors": [
+    "#E6A100", 
+    "#D45B00", 
+    "#9A2A00", 
+    "#521200", 
+    "#FFC145", 
+    "#FF8A33", 
+    "#C83C00", 
+    "#2F0A00"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#4A3F35",
+  "tableAccent": "#E6A100",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "outspacePane": [{
+          "backgroundColor": {"solid": {"color": "#FDFBF7"}},
+          "foregroundColor": {"solid": {"color": "#4A3F35"}}
+        }],
+        "background": [{
+          "show": true,
+          "color": {"solid": {"color": "#FFFFFF"}},
+          "transparency": 0
+        }],
+        "visualHeader": [{
+          "foreground": {"solid": {"color": "#4A3F35"}}
+        }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{
+          "color": {"solid": {"color": "#FDFBF7"}},
+          "transparency": 0
+        }],
+        "outspace": [{
+          "color": {"solid": {"color": "#F0EAE1"}},
+          "transparency": 0
+        }]
+      }
+    }
+  }
+}

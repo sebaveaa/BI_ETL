@@ -1,8 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "ffa3bef4f12a64ed4266",
-  "displayName": "Clientes y Productos",
+  "displayName": "Clientes, Productos y Siniestros",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280
+  "width": 1280,
+  "pageBinding": {
+    "name": "4bd15a3912a11718136b",
+    "type": "Default",
+    "parameters": []
+  }
 }
