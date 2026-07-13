@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "0b2cc7fd0fc72aa6f63d",
   "position": {
-    "x": 909.32952924393726,
-    "y": 390.75606276747504,
+    "x": 372.72727272727269,
+    "y": 0,
     "z": 2000,
-    "height": 233.72325249643367,
-    "width": 370.6704707560628,
+    "height": 235.45454545454544,
+    "width": 418.18181818181813,
     "tabOrder": 2000
   },
   "visual": {
@@ -69,38 +69,21 @@
         "isDefaultSort": true
       }
     },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "854d6f94eaff04c7491b",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "Ingresos"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "cdafec7c9ac3b1bbad61",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "Meta Ingreso"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

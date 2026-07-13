@@ -1,8 +1,0 @@
-{
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
-  "name": "298be8932d05bf2b8040",
-  "displayName": "Calidad de productos",
-  "displayOption": "FitToPage",
-  "height": 720,
-  "width": 1280
-}

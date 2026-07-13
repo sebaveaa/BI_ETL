@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "62cb12562aa29a5f5582",
   "position": {
-    "x": 0,
-    "y": 359.71469329529248,
+    "x": 16.363636363636363,
+    "y": 0,
     "z": 0,
-    "height": 359.71469329529248,
-    "width": 629.95720399429388,
+    "height": 235.45454545454544,
+    "width": 356.36363636363632,
     "tabOrder": 0
   },
   "visual": {
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "seguro_dw_g30124802 dim_estado_contrato.descrip_estado",
-              "nativeQueryRef": "descrip_estado",
-              "active": true
+              "nativeQueryRef": "su estado",
+              "active": true,
+              "displayName": "su estado"
             }
           ]
         },
@@ -46,7 +47,8 @@
                 }
               },
               "queryRef": "_Medidas.Cantidad Contratos",
-              "nativeQueryRef": "Cantidad Contratos"
+              "nativeQueryRef": "Contratos",
+              "displayName": "Contratos"
             }
           ]
         }
@@ -71,37 +73,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "b13e667f8dd11c9ec83d",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "seguro_dw_g30124802 dim_estado_contrato"
-              }
-            },
-            "Property": "descrip_estado"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "7e55f13779e9ddb1e0ed",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "Cantidad Contratos"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

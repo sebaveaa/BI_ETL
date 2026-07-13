@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "064f783a945a52b2e16f",
   "position": {
-    "x": 848.5393258426966,
-    "y": 25.8876404494382,
+    "x": 16.363636363636363,
+    "y": 229.99999999999997,
     "z": 1000,
-    "height": 401.73782771535582,
-    "width": 431.46067415730334,
+    "height": 350,
+    "width": 384.5454545454545,
     "tabOrder": 1000
   },
   "visual": {
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "seguro_dw_g30124802 dim_tiempo.cod_annio",
-              "nativeQueryRef": "cod_annio",
-              "active": true
+              "nativeQueryRef": "Año",
+              "active": true,
+              "displayName": "Año"
             }
           ]
         },
@@ -46,7 +47,8 @@
                 }
               },
               "queryRef": "seguro_dw_g30124802 dim_producto.nb_producto",
-              "nativeQueryRef": "nb_producto"
+              "nativeQueryRef": "Tipo",
+              "displayName": "Tipo"
             }
           ]
         },
@@ -88,52 +90,21 @@
         "isDefaultSort": true
       }
     },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Scalar'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "462fa1a56cce99287c5d",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "seguro_dw_g30124802 dim_tiempo"
-              }
-            },
-            "Property": "cod_annio"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "2549fa4ead677fdfe6fb",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "seguro_dw_g30124802 dim_producto"
-              }
-            },
-            "Property": "nb_producto"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "7e2f595d5d9fc49e82bb",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "Ingresos"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }
