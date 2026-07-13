@@ -22,7 +22,7 @@
                     "Column": {
                       "Expression": {
                         "SourceRef": {
-                          "Entity": "seguro_dw_g30124802 fact_registro_contrato"
+                          "Entity": "fact_registro_contrato"
                         }
                       },
                       "Property": "monto"
@@ -40,7 +40,7 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "seguro_dw_g30124802 fact_registro_contrato"
+                      "Entity": "fact_registro_contrato"
                     }
                   },
                   "Property": "Recuento de sk_dim_estado_contrato para Activo"
@@ -62,7 +62,7 @@
                   "Column": {
                     "Expression": {
                       "SourceRef": {
-                        "Entity": "seguro_dw_g30124802 fact_registro_contrato"
+                        "Entity": "fact_registro_contrato"
                       }
                     },
                     "Property": "monto"

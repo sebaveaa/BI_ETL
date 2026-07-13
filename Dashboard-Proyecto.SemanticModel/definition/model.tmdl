@@ -8,24 +8,24 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 1
 
-annotation PBI_QueryOrder = ["seguro_dw_g30124802 dim_cliente","seguro_dw_g30124802 dim_contrato","seguro_dw_g30124802 dim_estado_contrato","seguro_dw_g30124802 dim_evaluacion_servicio","seguro_dw_g30124802 dim_producto","seguro_dw_g30124802 dim_siniestro","seguro_dw_g30124802 dim_sucursal","seguro_dw_g30124802 dim_tiempo","seguro_dw_g30124802 fact_evaluacion_servicio","seguro_dw_g30124802 fact_metas","seguro_dw_g30124802 fact_registro_contrato","seguro_dw_g30124802 fact_registro_siniestro","_Medidas"]
+annotation PBI_QueryOrder = ["dim_cliente","dim_contrato","dim_estado_contrato","dim_evaluacion_servicio","dim_producto","dim_siniestro","dim_sucursal","dim_tiempo","fact_evaluacion_servicio","fact_metas","fact_registro_contrato","fact_registro_siniestro","_Medidas"]
 
 annotation PBI_ProTooling = ["DevMode"]
 
-ref table 'seguro_dw_g30124802 dim_cliente'
-ref table 'seguro_dw_g30124802 dim_contrato'
-ref table 'seguro_dw_g30124802 dim_estado_contrato'
-ref table 'seguro_dw_g30124802 dim_evaluacion_servicio'
-ref table 'seguro_dw_g30124802 dim_producto'
-ref table 'seguro_dw_g30124802 dim_siniestro'
-ref table 'seguro_dw_g30124802 dim_sucursal'
-ref table 'seguro_dw_g30124802 dim_tiempo'
+ref table dim_cliente
+ref table dim_contrato
+ref table dim_estado_contrato
+ref table dim_evaluacion_servicio
+ref table dim_producto
+ref table dim_siniestro
+ref table dim_sucursal
+ref table dim_tiempo
 ref table DateTableTemplate_0d84faa6-69a7-4e38-b84b-c2fb3a582569
 ref table LocalDateTable_eadf3c52-673e-4868-b76e-d48f474a1f68
-ref table 'seguro_dw_g30124802 fact_evaluacion_servicio'
-ref table 'seguro_dw_g30124802 fact_metas'
-ref table 'seguro_dw_g30124802 fact_registro_contrato'
-ref table 'seguro_dw_g30124802 fact_registro_siniestro'
+ref table fact_evaluacion_servicio
+ref table fact_metas
+ref table fact_registro_contrato
+ref table fact_registro_siniestro
 ref table _Medidas
 
 ref cultureInfo es-ES

@@ -1,4 +1,4 @@
-table 'seguro_dw_g30124802 fact_registro_siniestro'
+table fact_registro_siniestro
 	lineageTag: 0ed203e1-15ea-4f65-b5ab-03df08344752
 
 	column sk_fecha_siniestro
@@ -101,7 +101,7 @@ table 'seguro_dw_g30124802 fact_registro_siniestro'
 
 		annotation SummarizationSetBy = Automatic
 
-	partition 'seguro_dw_g30124802 fact_registro_siniestro' = m
+	partition fact_registro_siniestro = m
 		mode: import
 		source =
 				let

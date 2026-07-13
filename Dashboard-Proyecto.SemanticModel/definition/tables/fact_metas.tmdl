@@ -1,4 +1,4 @@
-table 'seguro_dw_g30124802 fact_metas'
+table fact_metas
 	lineageTag: 3e759d31-dc86-4685-acb9-65218459a83c
 
 	column sk_dim_fecha_inicio_meta
@@ -7,6 +7,8 @@ table 'seguro_dw_g30124802 fact_metas'
 		lineageTag: 3ebf4dba-8322-4146-9b5a-a1faa39b3278
 		summarizeBy: sum
 		sourceColumn: sk_dim_fecha_inicio_meta
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 
@@ -17,6 +19,8 @@ table 'seguro_dw_g30124802 fact_metas'
 		summarizeBy: none
 		sourceColumn: sk_dim_fecha_fin_meta
 
+		changedProperty = IsHidden
+
 		annotation SummarizationSetBy = Automatic
 
 	column sk_dim_cliente
@@ -25,6 +29,8 @@ table 'seguro_dw_g30124802 fact_metas'
 		lineageTag: fe693d10-0858-4bf0-9c0c-c87dfb83073b
 		summarizeBy: none
 		sourceColumn: sk_dim_cliente
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 
@@ -35,6 +41,8 @@ table 'seguro_dw_g30124802 fact_metas'
 		summarizeBy: none
 		sourceColumn: sk_dim_producto
 
+		changedProperty = IsHidden
+
 		annotation SummarizationSetBy = Automatic
 
 	column sk_dim_contrato
@@ -44,6 +52,8 @@ table 'seguro_dw_g30124802 fact_metas'
 		summarizeBy: none
 		sourceColumn: sk_dim_contrato
 
+		changedProperty = IsHidden
+
 		annotation SummarizationSetBy = Automatic
 
 	column monto_meta_ingreso
@@ -51,6 +61,8 @@ table 'seguro_dw_g30124802 fact_metas'
 		lineageTag: 1043e55e-70e2-4872-9ca6-4027798d0fb4
 		summarizeBy: sum
 		sourceColumn: monto_meta_ingreso
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 
@@ -63,6 +75,8 @@ table 'seguro_dw_g30124802 fact_metas'
 		summarizeBy: sum
 		sourceColumn: meta_renovacion
 
+		changedProperty = IsHidden
+
 		annotation SummarizationSetBy = Automatic
 
 	column meta_asegurados
@@ -72,9 +86,11 @@ table 'seguro_dw_g30124802 fact_metas'
 		summarizeBy: sum
 		sourceColumn: meta_asegurados
 
+		changedProperty = IsHidden
+
 		annotation SummarizationSetBy = Automatic
 
-	partition 'seguro_dw_g30124802 fact_metas' = m
+	partition fact_metas = m
 		mode: import
 		source =
 				let
@@ -82,6 +98,8 @@ table 'seguro_dw_g30124802 fact_metas'
 				    seguro_dw_g30124802_fact_metas = Origen{[Schema="seguro_dw_g30124802",Item="fact_metas"]}[Data]
 				in
 				    seguro_dw_g30124802_fact_metas
+
+	changedProperty = IsHidden
 
 	annotation PBI_ResultType = Table
 

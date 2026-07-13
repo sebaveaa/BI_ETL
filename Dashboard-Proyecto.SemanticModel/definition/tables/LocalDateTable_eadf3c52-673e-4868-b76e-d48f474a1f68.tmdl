@@ -110,7 +110,7 @@ table LocalDateTable_eadf3c52-673e-4868-b76e-d48f474a1f68
 
 	partition LocalDateTable_eadf3c52-673e-4868-b76e-d48f474a1f68 = calculated
 		mode: import
-		source = Calendar(Date(Year(MIN('seguro_dw_g30124802 dim_tiempo'[fecha_completa])), 1, 1), Date(Year(MAX('seguro_dw_g30124802 dim_tiempo'[fecha_completa])), 12, 31))
+		source = Calendar(Date(Year(MIN('dim_tiempo'[fecha_completa])), 1, 1), Date(Year(MAX('dim_tiempo'[fecha_completa])), 12, 31))
 
 	annotation __PBI_LocalDateTable = true
 

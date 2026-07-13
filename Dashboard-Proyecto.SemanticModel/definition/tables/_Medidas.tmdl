@@ -1,16 +1,16 @@
 table _Medidas
 	lineageTag: 307286b0-ff03-4b62-b9bf-1b9aa602be70
 
-	measure Ingresos = SUM('seguro_dw_g30124802 fact_registro_contrato'[monto])
+	measure Ingresos = SUM('fact_registro_contrato'[monto])
 		lineageTag: 57776ce4-7c2b-4c6c-8792-3442df22fa9d
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure 'Cantidad Contratos' = COUNTROWS('seguro_dw_g30124802 fact_registro_contrato')
+	measure 'Cantidad Contratos' = COUNTROWS('fact_registro_contrato')
 		formatString: 0
 		lineageTag: c5fc63ec-e64f-47a8-a5ff-a9286c2b4360
 
-	measure 'Cantidad Femenino' = CALCULATE(COUNTROWS('seguro_dw_g30124802 fact_registro_contrato'), 'seguro_dw_g30124802 dim_cliente'[sexo] = "F")
+	measure 'Cantidad Femenino' = CALCULATE(COUNTROWS('fact_registro_contrato'), 'dim_cliente'[sexo] = "F")
 		formatString: 0
 		lineageTag: 763a0686-cde8-4f16-be17-aa0ce92a9f0e
 
@@ -19,7 +19,7 @@ table _Medidas
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure 'Meta Ingreso' = SUM('seguro_dw_g30124802 fact_metas'[monto_meta_ingreso])
+	measure 'Meta Ingreso' = SUM('fact_metas'[monto_meta_ingreso])
 		lineageTag: 2cb4b36d-a329-47b2-98bd-70c0c3f8226a
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
@@ -29,21 +29,21 @@ table _Medidas
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure '% Recomienda' = AVERAGE('seguro_dw_g30124802 fact_evaluacion_servicio'[recomienda_amigo])
+	measure '% Recomienda' = AVERAGE('fact_evaluacion_servicio'[recomienda_amigo])
 		lineageTag: a9011b69-490a-4dfb-b44b-924bb841760a
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure 'Cantidad Siniestros' = COUNTROWS('seguro_dw_g30124802 fact_registro_siniestro')
+	measure 'Cantidad Siniestros' = COUNTROWS('fact_registro_siniestro')
 		formatString: 0
 		lineageTag: a77a99b2-64a6-4107-bd21-406526516191
 
-	measure 'Monto Reconocido' = SUM('seguro_dw_g30124802 fact_registro_siniestro'[monto_reconocido])
+	measure 'Monto Reconocido' = SUM('fact_registro_siniestro'[monto_reconocido])
 		lineageTag: b935a54b-b5af-481d-806a-e0c730932ff1
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure 'Promedio Estrellas' = AVERAGEX('seguro_dw_g30124802 fact_evaluacion_servicio', RELATED('seguro_dw_g30124802 dim_evaluacion_servicio'[valor_estrellas]))
+	measure 'Promedio Estrellas' = AVERAGEX('fact_evaluacion_servicio', RELATED('dim_evaluacion_servicio'[valor_estrellas]))
 		lineageTag: d93f9879-1f63-45b5-9dda-91ab0bca201c
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}

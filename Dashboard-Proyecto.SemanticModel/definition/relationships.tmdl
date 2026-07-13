@@ -1,141 +1,141 @@
 relationship b5a2bd8c-4d39-4e81-b206-4d8b6186d887
 	joinOnDateBehavior: datePartOnly
-	fromColumn: 'seguro_dw_g30124802 dim_tiempo'.fecha_completa
+	fromColumn: dim_tiempo.fecha_completa
 	toColumn: LocalDateTable_eadf3c52-673e-4868-b76e-d48f474a1f68.Date
 
 relationship f988ae5c-8155-41e7-a417-076f9d6f9ac9
-	fromColumn: 'seguro_dw_g30124802 fact_evaluacion_servicio'.sk_dim_cliente
-	toColumn: 'seguro_dw_g30124802 dim_cliente'.sk_dim_cliente
+	fromColumn: fact_evaluacion_servicio.sk_dim_cliente
+	toColumn: dim_cliente.sk_dim_cliente
 
 	annotation PBI_IsFromSource = FS
 
 relationship f1a4a7e8-04b0-4fbd-bf26-0f9288f4663e
-	fromColumn: 'seguro_dw_g30124802 fact_evaluacion_servicio'.sk_dim_evaluacion_servicio
-	toColumn: 'seguro_dw_g30124802 dim_evaluacion_servicio'.sk_dim_evaluacion
+	fromColumn: fact_evaluacion_servicio.sk_dim_evaluacion_servicio
+	toColumn: dim_evaluacion_servicio.sk_dim_evaluacion
 
 	annotation PBI_IsFromSource = FS
 
 relationship 739baf44-b4c3-4205-9ea8-876e6ec9c1ec
-	fromColumn: 'seguro_dw_g30124802 fact_evaluacion_servicio'.sk_dim_producto
-	toColumn: 'seguro_dw_g30124802 dim_producto'.sk_dim_producto
+	fromColumn: fact_evaluacion_servicio.sk_dim_producto
+	toColumn: dim_producto.sk_dim_producto
 
 	annotation PBI_IsFromSource = FS
 
 relationship 29a18554-6005-4fb9-982f-ca96e2a70acc
-	fromColumn: 'seguro_dw_g30124802 fact_evaluacion_servicio'.sk_dim_tiempo
-	toColumn: 'seguro_dw_g30124802 dim_tiempo'.sk_dim_tiempo
+	fromColumn: fact_evaluacion_servicio.sk_dim_tiempo
+	toColumn: dim_tiempo.sk_dim_tiempo
 
 	annotation PBI_IsFromSource = FS
 
 relationship 7568d128-96f1-4651-8c9b-6e862d15d522
-	fromColumn: 'seguro_dw_g30124802 fact_metas'.sk_dim_cliente
-	toColumn: 'seguro_dw_g30124802 dim_cliente'.sk_dim_cliente
+	fromColumn: fact_metas.sk_dim_cliente
+	toColumn: dim_cliente.sk_dim_cliente
 
 	annotation PBI_IsFromSource = FS
 
 relationship 109e968d-d674-4db8-9dd8-eca3013db779
-	fromColumn: 'seguro_dw_g30124802 fact_metas'.sk_dim_contrato
-	toColumn: 'seguro_dw_g30124802 dim_contrato'.sk_dim_contrato
+	fromColumn: fact_metas.sk_dim_contrato
+	toColumn: dim_contrato.sk_dim_contrato
 
 	annotation PBI_IsFromSource = FS
 
 relationship 4d897dcf-b16b-4588-ac30-ac224e0908a7
-	fromColumn: 'seguro_dw_g30124802 fact_metas'.sk_dim_producto
-	toColumn: 'seguro_dw_g30124802 dim_producto'.sk_dim_producto
+	fromColumn: fact_metas.sk_dim_producto
+	toColumn: dim_producto.sk_dim_producto
 
 	annotation PBI_IsFromSource = FS
 
 relationship f0957da2-07ea-4eeb-baaa-098c92c23e28
-	fromColumn: 'seguro_dw_g30124802 fact_metas'.sk_dim_fecha_fin_meta
-	toColumn: 'seguro_dw_g30124802 dim_tiempo'.sk_dim_tiempo
+	fromColumn: fact_metas.sk_dim_fecha_fin_meta
+	toColumn: dim_tiempo.sk_dim_tiempo
 
 	annotation PBI_IsFromSource = FS
 
 relationship 8b31d62c-339d-4c09-b52e-0f4aedf6f33d
 	isActive: false
-	fromColumn: 'seguro_dw_g30124802 fact_metas'.sk_dim_fecha_inicio_meta
-	toColumn: 'seguro_dw_g30124802 dim_tiempo'.sk_dim_tiempo
+	fromColumn: fact_metas.sk_dim_fecha_inicio_meta
+	toColumn: dim_tiempo.sk_dim_tiempo
 
 	annotation PBI_IsFromSource = FS
 
 relationship bb5820d7-e963-4085-bac6-0af7706a6d7b
-	fromColumn: 'seguro_dw_g30124802 fact_registro_contrato'.sk_dim_cliente
-	toColumn: 'seguro_dw_g30124802 dim_cliente'.sk_dim_cliente
+	fromColumn: fact_registro_contrato.sk_dim_cliente
+	toColumn: dim_cliente.sk_dim_cliente
 
 	annotation PBI_IsFromSource = FS
 
 relationship 88b2f042-a412-4791-b143-7f5c8f9c9246
 	crossFilteringBehavior: bothDirections
-	fromColumn: 'seguro_dw_g30124802 fact_registro_contrato'.sk_dim_contrato
-	toColumn: 'seguro_dw_g30124802 dim_contrato'.sk_dim_contrato
+	fromColumn: fact_registro_contrato.sk_dim_contrato
+	toColumn: dim_contrato.sk_dim_contrato
 
 	annotation PBI_IsFromSource = FS
 
 relationship f869ea14-5635-42e7-993d-3db2e866bf36
-	fromColumn: 'seguro_dw_g30124802 fact_registro_contrato'.sk_dim_estado_contrato
-	toColumn: 'seguro_dw_g30124802 dim_estado_contrato'.sk_dim_estado
+	fromColumn: fact_registro_contrato.sk_dim_estado_contrato
+	toColumn: dim_estado_contrato.sk_dim_estado
 
 	annotation PBI_IsFromSource = FS
 
 relationship ee691fe4-cb42-4485-82b8-978d712f3fa6
-	fromColumn: 'seguro_dw_g30124802 fact_registro_contrato'.sk_dim_producto
-	toColumn: 'seguro_dw_g30124802 dim_producto'.sk_dim_producto
+	fromColumn: fact_registro_contrato.sk_dim_producto
+	toColumn: dim_producto.sk_dim_producto
 
 	annotation PBI_IsFromSource = FS
 
 relationship 0012adbf-ec34-4818-a4dd-54f6f801140d
-	fromColumn: 'seguro_dw_g30124802 fact_registro_contrato'.sk_dim_tiempo_fecha_fin
-	toColumn: 'seguro_dw_g30124802 dim_tiempo'.sk_dim_tiempo
+	fromColumn: fact_registro_contrato.sk_dim_tiempo_fecha_fin
+	toColumn: dim_tiempo.sk_dim_tiempo
 
 	annotation PBI_IsFromSource = FS
 
 relationship 7feea376-ba4c-4d83-a335-883ebd25e55d
 	isActive: false
-	fromColumn: 'seguro_dw_g30124802 fact_registro_contrato'.sk_dim_tiempo_fecha_inicio
-	toColumn: 'seguro_dw_g30124802 dim_tiempo'.sk_dim_tiempo
+	fromColumn: fact_registro_contrato.sk_dim_tiempo_fecha_inicio
+	toColumn: dim_tiempo.sk_dim_tiempo
 
 	annotation PBI_IsFromSource = FS
 
 relationship 4e628d04-0d93-4967-aabc-dadc57c4f467
-	fromColumn: 'seguro_dw_g30124802 fact_registro_siniestro'.sk_dim_cliente
-	toColumn: 'seguro_dw_g30124802 dim_cliente'.sk_dim_cliente
+	fromColumn: fact_registro_siniestro.sk_dim_cliente
+	toColumn: dim_cliente.sk_dim_cliente
 
 	annotation PBI_IsFromSource = FS
 
 relationship b31e8ebf-0e72-4815-ac5f-900fdb9ea663
-	fromColumn: 'seguro_dw_g30124802 fact_registro_siniestro'.sk_dim_contrato
-	toColumn: 'seguro_dw_g30124802 dim_contrato'.sk_dim_contrato
+	fromColumn: fact_registro_siniestro.sk_dim_contrato
+	toColumn: dim_contrato.sk_dim_contrato
 
 	annotation PBI_IsFromSource = FS
 
 relationship 4be18c82-c928-49e8-9b4c-aab3b0d2806f
-	fromColumn: 'seguro_dw_g30124802 fact_registro_siniestro'.sk_dim_producto
-	toColumn: 'seguro_dw_g30124802 dim_producto'.sk_dim_producto
+	fromColumn: fact_registro_siniestro.sk_dim_producto
+	toColumn: dim_producto.sk_dim_producto
 
 	annotation PBI_IsFromSource = FS
 
 relationship 298cc0df-ccac-42e2-8a62-084c1afada88
-	fromColumn: 'seguro_dw_g30124802 fact_registro_siniestro'.sk_dim_siniestro
-	toColumn: 'seguro_dw_g30124802 dim_siniestro'.sk_dim_siniestro
+	fromColumn: fact_registro_siniestro.sk_dim_siniestro
+	toColumn: dim_siniestro.sk_dim_siniestro
 
 	annotation PBI_IsFromSource = FS
 
 relationship 00c8502b-366f-4fc7-ae64-4cb2188d811a
-	fromColumn: 'seguro_dw_g30124802 fact_registro_siniestro'.sk_dim_sucursal
-	toColumn: 'seguro_dw_g30124802 dim_sucursal'.sk_dim_sucursal
+	fromColumn: fact_registro_siniestro.sk_dim_sucursal
+	toColumn: dim_sucursal.sk_dim_sucursal
 
 	annotation PBI_IsFromSource = FS
 
 relationship 60986531-cfbd-4216-be56-22198b50ed3a
-	fromColumn: 'seguro_dw_g30124802 fact_registro_siniestro'.sk_fecha_respuesta
-	toColumn: 'seguro_dw_g30124802 dim_tiempo'.sk_dim_tiempo
+	fromColumn: fact_registro_siniestro.sk_fecha_respuesta
+	toColumn: dim_tiempo.sk_dim_tiempo
 
 	annotation PBI_IsFromSource = FS
 
 relationship 7b3defe0-fbaf-405a-a370-b17a597c950d
 	isActive: false
-	fromColumn: 'seguro_dw_g30124802 fact_registro_siniestro'.sk_fecha_siniestro
-	toColumn: 'seguro_dw_g30124802 dim_tiempo'.sk_dim_tiempo
+	fromColumn: fact_registro_siniestro.sk_fecha_siniestro
+	toColumn: dim_tiempo.sk_dim_tiempo
 
 	annotation PBI_IsFromSource = FS
 

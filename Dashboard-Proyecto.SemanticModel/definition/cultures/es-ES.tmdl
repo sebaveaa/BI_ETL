@@ -8,7 +8,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_cliente": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_cliente"
+			          "ConceptualEntity": "dim_cliente"
 			        }
 			      },
 			      "State": "Generated",
@@ -23,7 +23,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_cliente.sk_dim_cliente": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_cliente",
+			          "ConceptualEntity": "dim_cliente",
 			          "ConceptualProperty": "sk_dim_cliente"
 			        }
 			      },
@@ -46,7 +46,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_cliente.cod_cliente": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_cliente",
+			          "ConceptualEntity": "dim_cliente",
 			          "ConceptualProperty": "cod_cliente"
 			        }
 			      },
@@ -69,7 +69,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_cliente.nb_cliente": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_cliente",
+			          "ConceptualEntity": "dim_cliente",
 			          "ConceptualProperty": "nb_cliente"
 			        }
 			      },
@@ -92,7 +92,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_cliente.ci_rif": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_cliente",
+			          "ConceptualEntity": "dim_cliente",
 			          "ConceptualProperty": "ci_rif"
 			        }
 			      },
@@ -121,7 +121,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_cliente.telefono": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_cliente",
+			          "ConceptualEntity": "dim_cliente",
 			          "ConceptualProperty": "telefono"
 			        }
 			      },
@@ -137,7 +137,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_cliente.direccion": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_cliente",
+			          "ConceptualEntity": "dim_cliente",
 			          "ConceptualProperty": "direccion"
 			        }
 			      },
@@ -153,7 +153,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_cliente.sexo": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_cliente",
+			          "ConceptualEntity": "dim_cliente",
 			          "ConceptualProperty": "sexo"
 			        }
 			      },
@@ -169,7 +169,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_cliente.email": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_cliente",
+			          "ConceptualEntity": "dim_cliente",
 			          "ConceptualProperty": "email"
 			        }
 			      },
@@ -215,7 +215,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_contrato": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_contrato"
+			          "ConceptualEntity": "dim_contrato"
 			        }
 			      },
 			      "State": "Generated",
@@ -230,7 +230,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_contrato.sk_dim_contrato": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_contrato",
+			          "ConceptualEntity": "dim_contrato",
 			          "ConceptualProperty": "sk_dim_contrato"
 			        }
 			      },
@@ -253,7 +253,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_contrato.nro_contrato": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_contrato",
+			          "ConceptualEntity": "dim_contrato",
 			          "ConceptualProperty": "nro_contrato"
 			        }
 			      },
@@ -276,7 +276,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_contrato.descrip_contrato": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_contrato",
+			          "ConceptualEntity": "dim_contrato",
 			          "ConceptualProperty": "descrip_contrato"
 			        }
 			      },
@@ -299,7 +299,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_estado_contrato": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_estado_contrato"
+			          "ConceptualEntity": "dim_estado_contrato"
 			        }
 			      },
 			      "State": "Generated",
@@ -314,7 +314,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_estado_contrato.sk_dim_estado": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_estado_contrato",
+			          "ConceptualEntity": "dim_estado_contrato",
 			          "ConceptualProperty": "sk_dim_estado"
 			        }
 			      },
@@ -349,7 +349,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_estado_contrato.cod_estado": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_estado_contrato",
+			          "ConceptualEntity": "dim_estado_contrato",
 			          "ConceptualProperty": "cod_estado"
 			        }
 			      },
@@ -378,7 +378,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_estado_contrato.descrip_estado": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_estado_contrato",
+			          "ConceptualEntity": "dim_estado_contrato",
 			          "ConceptualProperty": "descrip_estado"
 			        }
 			      },
@@ -411,7 +411,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_evaluacion_servicio": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+			          "ConceptualEntity": "dim_evaluacion_servicio"
 			        }
 			      },
 			      "State": "Generated",
@@ -426,7 +426,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_evaluacion_servicio.sk_dim_evaluacion": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_evaluacion_servicio",
+			          "ConceptualEntity": "dim_evaluacion_servicio",
 			          "ConceptualProperty": "sk_dim_evaluacion"
 			        }
 			      },
@@ -449,7 +449,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_evaluacion_servicio.cod_evaluacion": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_evaluacion_servicio",
+			          "ConceptualEntity": "dim_evaluacion_servicio",
 			          "ConceptualProperty": "cod_evaluacion"
 			        }
 			      },
@@ -472,7 +472,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_evaluacion_servicio.nb_descrip": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_evaluacion_servicio",
+			          "ConceptualEntity": "dim_evaluacion_servicio",
 			          "ConceptualProperty": "nb_descrip"
 			        }
 			      },
@@ -495,7 +495,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_evaluacion_servicio.valor_estrella": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_evaluacion_servicio",
+			          "ConceptualEntity": "dim_evaluacion_servicio",
 			          "ConceptualProperty": "valor_estrellas"
 			        }
 			      },
@@ -518,7 +518,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_producto"
+			          "ConceptualEntity": "dim_producto"
 			        }
 			      },
 			      "State": "Generated",
@@ -533,7 +533,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_producto.sk_dim_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_producto",
+			          "ConceptualEntity": "dim_producto",
 			          "ConceptualProperty": "sk_dim_producto"
 			        }
 			      },
@@ -556,7 +556,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_producto.cod_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_producto",
+			          "ConceptualEntity": "dim_producto",
 			          "ConceptualProperty": "cod_producto"
 			        }
 			      },
@@ -579,7 +579,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_producto.nb_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_producto",
+			          "ConceptualEntity": "dim_producto",
 			          "ConceptualProperty": "nb_producto"
 			        }
 			      },
@@ -632,7 +632,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_producto.descrip_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_producto",
+			          "ConceptualEntity": "dim_producto",
 			          "ConceptualProperty": "descrip_producto"
 			        }
 			      },
@@ -655,7 +655,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_producto.cod_tipo_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_producto",
+			          "ConceptualEntity": "dim_producto",
 			          "ConceptualProperty": "cod_tipo_producto"
 			        }
 			      },
@@ -678,7 +678,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_producto.nb_tipo_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_producto",
+			          "ConceptualEntity": "dim_producto",
 			          "ConceptualProperty": "nb_tipo_producto"
 			        }
 			      },
@@ -711,7 +711,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_producto.calificacion": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_producto",
+			          "ConceptualEntity": "dim_producto",
 			          "ConceptualProperty": "calificacion"
 			        }
 			      },
@@ -727,7 +727,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_siniestro": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_siniestro"
+			          "ConceptualEntity": "dim_siniestro"
 			        }
 			      },
 			      "State": "Generated",
@@ -742,7 +742,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_siniestro.sk_dim_siniestro": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_siniestro",
+			          "ConceptualEntity": "dim_siniestro",
 			          "ConceptualProperty": "sk_dim_siniestro"
 			        }
 			      },
@@ -765,7 +765,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_siniestro.nro_siniestro": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_siniestro",
+			          "ConceptualEntity": "dim_siniestro",
 			          "ConceptualProperty": "nro_siniestro"
 			        }
 			      },
@@ -788,7 +788,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_siniestro.descrip_siniestro": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_siniestro",
+			          "ConceptualEntity": "dim_siniestro",
 			          "ConceptualProperty": "descrip_siniestro"
 			        }
 			      },
@@ -821,7 +821,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_sucursal": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal"
+			          "ConceptualEntity": "dim_sucursal"
 			        }
 			      },
 			      "State": "Generated",
@@ -836,7 +836,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_sucursal.sk_dim_sucursal": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal",
+			          "ConceptualEntity": "dim_sucursal",
 			          "ConceptualProperty": "sk_dim_sucursal"
 			        }
 			      },
@@ -859,7 +859,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_sucursal.cod_sucursal": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal",
+			          "ConceptualEntity": "dim_sucursal",
 			          "ConceptualProperty": "cod_sucursal"
 			        }
 			      },
@@ -882,7 +882,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_sucursal.nb_sucursal": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal",
+			          "ConceptualEntity": "dim_sucursal",
 			          "ConceptualProperty": "nb_sucursal"
 			        }
 			      },
@@ -905,7 +905,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_sucursal.cod_ciudad": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal",
+			          "ConceptualEntity": "dim_sucursal",
 			          "ConceptualProperty": "cod_ciudad"
 			        }
 			      },
@@ -928,7 +928,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_sucursal.nb_ciudad": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal",
+			          "ConceptualEntity": "dim_sucursal",
 			          "ConceptualProperty": "nb_ciudad"
 			        }
 			      },
@@ -951,7 +951,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_sucursal.cod_pais": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal",
+			          "ConceptualEntity": "dim_sucursal",
 			          "ConceptualProperty": "cod_pais"
 			        }
 			      },
@@ -974,7 +974,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_sucursal.nb_pais": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal",
+			          "ConceptualEntity": "dim_sucursal",
 			          "ConceptualProperty": "nb_pais"
 			        }
 			      },
@@ -997,7 +997,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			          "ConceptualEntity": "dim_tiempo"
 			        }
 			      },
 			      "State": "Generated",
@@ -1012,7 +1012,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.sk_dim_tiempo": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "ConceptualProperty": "sk_dim_tiempo"
 			        }
 			      },
@@ -1035,7 +1035,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.cod_annio": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "ConceptualProperty": "cod_annio"
 			        }
 			      },
@@ -1068,7 +1068,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.cod_me": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "ConceptualProperty": "cod_mes"
 			        }
 			      },
@@ -1091,7 +1091,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.cod_dia": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "ConceptualProperty": "cod_dia"
 			        }
 			      },
@@ -1114,7 +1114,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.desc_me": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "ConceptualProperty": "desc_mes"
 			        }
 			      },
@@ -1147,7 +1147,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.desc_trimestre": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "ConceptualProperty": "desc_trimestre"
 			        }
 			      },
@@ -1180,7 +1180,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.desc_semestre": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "ConceptualProperty": "desc_semestre"
 			        }
 			      },
@@ -1213,7 +1213,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.fecha_completa": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "ConceptualProperty": "fecha_completa"
 			        }
 			      },
@@ -1243,7 +1243,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.fecha_completa.jerarquía_de_fecha": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "VariationSource": "fecha_completa",
 			          "VariationSet": "Variación",
 			          "Hierarchy": "Jerarquía de fechas"
@@ -1261,7 +1261,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.fecha_completa.año": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "VariationSource": "fecha_completa",
 			          "VariationSet": "Variación",
 			          "Hierarchy": "Jerarquía de fechas",
@@ -1285,7 +1285,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.fecha_completa.trimestre": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "VariationSource": "fecha_completa",
 			          "VariationSet": "Variación",
 			          "Hierarchy": "Jerarquía de fechas",
@@ -1309,7 +1309,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.fecha_completa.me": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "VariationSource": "fecha_completa",
 			          "VariationSet": "Variación",
 			          "Hierarchy": "Jerarquía de fechas",
@@ -1333,7 +1333,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_dim_tiempo.fecha_completa.día": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo",
+			          "ConceptualEntity": "dim_tiempo",
 			          "VariationSource": "fecha_completa",
 			          "VariationSet": "Variación",
 			          "Hierarchy": "Jerarquía de fechas",
@@ -1357,7 +1357,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_evaluacion_servicio": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio"
+			          "ConceptualEntity": "fact_evaluacion_servicio"
 			        }
 			      },
 			      "State": "Generated",
@@ -1372,7 +1372,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_evaluacion_servicio.sk_dim_cliente": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio",
+			          "ConceptualEntity": "fact_evaluacion_servicio",
 			          "ConceptualProperty": "sk_dim_cliente"
 			        }
 			      },
@@ -1398,7 +1398,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_evaluacion_servicio.sk_dim_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio",
+			          "ConceptualEntity": "fact_evaluacion_servicio",
 			          "ConceptualProperty": "sk_dim_producto"
 			        }
 			      },
@@ -1424,7 +1424,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_evaluacion_servicio.sk_dim_evaluacion_servicio": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio",
+			          "ConceptualEntity": "fact_evaluacion_servicio",
 			          "ConceptualProperty": "sk_dim_evaluacion_servicio"
 			        }
 			      },
@@ -1450,7 +1450,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_evaluacion_servicio.sk_dim_tiempo": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio",
+			          "ConceptualEntity": "fact_evaluacion_servicio",
 			          "ConceptualProperty": "sk_dim_tiempo"
 			        }
 			      },
@@ -1476,7 +1476,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_evaluacion_servicio.cantidad": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio",
+			          "ConceptualEntity": "fact_evaluacion_servicio",
 			          "ConceptualProperty": "cantidad"
 			        }
 			      },
@@ -1492,7 +1492,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_evaluacion_servicio.recomienda_amigo": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio",
+			          "ConceptualEntity": "fact_evaluacion_servicio",
 			          "ConceptualProperty": "recomienda_amigo"
 			        }
 			      },
@@ -1515,7 +1515,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_meta": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_metas"
+			          "ConceptualEntity": "fact_metas"
 			        }
 			      },
 			      "State": "Generated",
@@ -1530,7 +1530,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_meta.sk_dim_fecha_inicio_meta": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_metas",
+			          "ConceptualEntity": "fact_metas",
 			          "ConceptualProperty": "sk_dim_fecha_inicio_meta"
 			        }
 			      },
@@ -1553,7 +1553,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_meta.sk_dim_fecha_fin_meta": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_metas",
+			          "ConceptualEntity": "fact_metas",
 			          "ConceptualProperty": "sk_dim_fecha_fin_meta"
 			        }
 			      },
@@ -1579,7 +1579,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_meta.sk_dim_cliente": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_metas",
+			          "ConceptualEntity": "fact_metas",
 			          "ConceptualProperty": "sk_dim_cliente"
 			        }
 			      },
@@ -1605,7 +1605,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_meta.sk_dim_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_metas",
+			          "ConceptualEntity": "fact_metas",
 			          "ConceptualProperty": "sk_dim_producto"
 			        }
 			      },
@@ -1631,7 +1631,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_meta.sk_dim_contrato": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_metas",
+			          "ConceptualEntity": "fact_metas",
 			          "ConceptualProperty": "sk_dim_contrato"
 			        }
 			      },
@@ -1657,7 +1657,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_meta.monto_meta_ingreso": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_metas",
+			          "ConceptualEntity": "fact_metas",
 			          "ConceptualProperty": "monto_meta_ingreso"
 			        }
 			      },
@@ -1680,7 +1680,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_meta.meta_renovacion": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_metas",
+			          "ConceptualEntity": "fact_metas",
 			          "ConceptualProperty": "meta_renovacion"
 			        }
 			      },
@@ -1703,7 +1703,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_meta.meta_asegurado": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_metas",
+			          "ConceptualEntity": "fact_metas",
 			          "ConceptualProperty": "meta_asegurados"
 			        }
 			      },
@@ -1726,7 +1726,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			          "ConceptualEntity": "fact_registro_contrato"
 			        }
 			      },
 			      "State": "Generated",
@@ -1741,7 +1741,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.sk_dim_tiempo_fecha_inicio": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "sk_dim_tiempo_fecha_inicio"
 			        }
 			      },
@@ -1764,7 +1764,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.sk_dim_tiempo_fecha_fin": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "sk_dim_tiempo_fecha_fin"
 			        }
 			      },
@@ -1890,7 +1890,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.sk_dim_cliente": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "sk_dim_cliente"
 			        }
 			      },
@@ -1916,7 +1916,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.sk_dim_contrato": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "sk_dim_contrato"
 			        }
 			      },
@@ -1942,7 +1942,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.sk_dim_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "sk_dim_producto"
 			        }
 			      },
@@ -1968,7 +1968,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.sk_dim_estado_contrato": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "sk_dim_estado_contrato"
 			        }
 			      },
@@ -1994,7 +1994,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.monto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "monto"
 			        }
 			      },
@@ -2010,7 +2010,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.cantidad": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "cantidad"
 			        }
 			      },
@@ -2026,7 +2026,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.cantidad_cliente": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "cantidad_cliente"
 			        }
 			      },
@@ -2049,7 +2049,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.cantidad_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "cantidad_producto"
 			        }
 			      },
@@ -2072,7 +2072,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.cantidad_contrato": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "cantidad_contrato"
 			        }
 			      },
@@ -2095,7 +2095,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			          "ConceptualEntity": "fact_registro_siniestro"
 			        }
 			      },
 			      "State": "Generated",
@@ -2110,7 +2110,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro.sk_fecha_siniestro": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro",
+			          "ConceptualEntity": "fact_registro_siniestro",
 			          "ConceptualProperty": "sk_fecha_siniestro"
 			        }
 			      },
@@ -2133,7 +2133,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro.sk_fecha_respuesta": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro",
+			          "ConceptualEntity": "fact_registro_siniestro",
 			          "ConceptualProperty": "sk_fecha_respuesta"
 			        }
 			      },
@@ -2159,7 +2159,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro.sk_dim_cliente": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro",
+			          "ConceptualEntity": "fact_registro_siniestro",
 			          "ConceptualProperty": "sk_dim_cliente"
 			        }
 			      },
@@ -2185,7 +2185,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro.sk_dim_contrato": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro",
+			          "ConceptualEntity": "fact_registro_siniestro",
 			          "ConceptualProperty": "sk_dim_contrato"
 			        }
 			      },
@@ -2211,7 +2211,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro.sk_dim_sucursal": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro",
+			          "ConceptualEntity": "fact_registro_siniestro",
 			          "ConceptualProperty": "sk_dim_sucursal"
 			        }
 			      },
@@ -2237,7 +2237,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro.sk_dim_producto": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro",
+			          "ConceptualEntity": "fact_registro_siniestro",
 			          "ConceptualProperty": "sk_dim_producto"
 			        }
 			      },
@@ -2263,7 +2263,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro.sk_dim_siniestro": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro",
+			          "ConceptualEntity": "fact_registro_siniestro",
 			          "ConceptualProperty": "sk_dim_siniestro"
 			        }
 			      },
@@ -2289,7 +2289,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro.cantidad": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro",
+			          "ConceptualEntity": "fact_registro_siniestro",
 			          "ConceptualProperty": "cantidad"
 			        }
 			      },
@@ -2305,7 +2305,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro.monto_reconocido": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro",
+			          "ConceptualEntity": "fact_registro_siniestro",
 			          "ConceptualProperty": "monto_reconocido"
 			        }
 			      },
@@ -2328,7 +2328,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro.monto_solicitado": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro",
+			          "ConceptualEntity": "fact_registro_siniestro",
 			          "ConceptualProperty": "monto_solicitado"
 			        }
 			      },
@@ -2351,7 +2351,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_siniestro.id_rechazo": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro",
+			          "ConceptualEntity": "fact_registro_siniestro",
 			          "ConceptualProperty": "id_rechazo"
 			        }
 			      },
@@ -2702,7 +2702,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.recuento_de_sk_dim_estado_contrato_para_activo": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "Recuento de sk_dim_estado_contrato para Activo"
 			        }
 			      },
@@ -2728,7 +2728,7 @@ cultureInfo es-ES
 			    "seguro_dw_g30124802_fact_registro_contrato.recuento_de_sk_dim_estado_contrato_para_activo_2": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato",
+			          "ConceptualEntity": "fact_registro_contrato",
 			          "ConceptualProperty": "Recuento de sk_dim_estado_contrato para Activo 2"
 			        }
 			      },
@@ -2745,7 +2745,7 @@ cultureInfo es-ES
 			  "Relationships": {
 			    "seguro_dw_g30124802_dim_tiempo_fecha_completa_me_has_seguro_dw_g30124802_dim_tiempo_fecha_completa_día": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -2811,7 +2811,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_fecha_completa_trimestre_has_seguro_dw_g30124802_dim_tiempo_fecha_completa_me": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -2877,7 +2877,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_fecha_completa_año_has_seguro_dw_g30124802_dim_tiempo_fecha_completa_trimestre": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -2943,7 +2943,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_fecha_completa_jerarquía_de_fecha_has_seguro_dw_g30124802_dim_tiempo_fecha_completa_día": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -2976,7 +2976,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_fecha_completa_jerarquía_de_fecha_has_seguro_dw_g30124802_dim_tiempo_fecha_completa_me": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3009,7 +3009,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_fecha_completa_jerarquía_de_fecha_has_seguro_dw_g30124802_dim_tiempo_fecha_completa_trimestre": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3042,7 +3042,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_fecha_completa_jerarquía_de_fecha_has_seguro_dw_g30124802_dim_tiempo_fecha_completa_año": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3075,7 +3075,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_fecha_completa_has_jerarquía_de_fecha": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3108,7 +3108,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_seguro_dw_g30124802_dim_tiempo": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3154,7 +3154,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_seguro_dw_g30124802_dim_sucursal": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3200,7 +3200,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_seguro_dw_g30124802_dim_siniestro": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3246,7 +3246,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_seguro_dw_g30124802_dim_producto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3292,7 +3292,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_seguro_dw_g30124802_dim_contrato": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3338,7 +3338,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_seguro_dw_g30124802_dim_cliente": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3384,7 +3384,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_seguro_dw_g30124802_dim_tiempo": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3430,7 +3430,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_seguro_dw_g30124802_dim_producto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3476,7 +3476,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_seguro_dw_g30124802_dim_estado_contrato": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3522,7 +3522,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_seguro_dw_g30124802_dim_contrato": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3568,7 +3568,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_seguro_dw_g30124802_dim_cliente": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3614,7 +3614,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_meta_has_seguro_dw_g30124802_dim_tiempo": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_metas"
+			        "ConceptualEntity": "fact_metas"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3667,7 +3667,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_meta_has_seguro_dw_g30124802_dim_producto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_metas"
+			        "ConceptualEntity": "fact_metas"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3713,7 +3713,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_meta_has_seguro_dw_g30124802_dim_contrato": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_metas"
+			        "ConceptualEntity": "fact_metas"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3759,7 +3759,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_meta_has_seguro_dw_g30124802_dim_cliente": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_metas"
+			        "ConceptualEntity": "fact_metas"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3805,7 +3805,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_evaluacion_servicio_has_seguro_dw_g30124802_dim_tiempo": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio"
+			        "ConceptualEntity": "fact_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3851,7 +3851,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_evaluacion_servicio_has_seguro_dw_g30124802_dim_producto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio"
+			        "ConceptualEntity": "fact_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3897,7 +3897,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_evaluacion_servicio_has_seguro_dw_g30124802_dim_evaluacion_servicio": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio"
+			        "ConceptualEntity": "fact_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3943,7 +3943,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_evaluacion_servicio_has_seguro_dw_g30124802_dim_cliente": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio"
+			        "ConceptualEntity": "fact_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -3989,7 +3989,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_recuento_de_sk_dim_estado_contrato_para_activo_2": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4022,7 +4022,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_recuento_de_sk_dim_estado_contrato_para_activo": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4055,7 +4055,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_evaluacion_servicio_has_entity__medida_promedio_estrellas": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio"
+			        "ConceptualEntity": "fact_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4088,7 +4088,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_evaluacion_servicio_has_entity__medida_promedio_estrellas": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+			        "ConceptualEntity": "dim_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4121,7 +4121,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_entity__medida_monto_reconocido": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4154,7 +4154,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_entity__medida_cantidad_siniestros": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4187,7 +4187,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_evaluacion_servicio_has_entity__medida_recomienda": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio"
+			        "ConceptualEntity": "fact_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4220,7 +4220,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_entity__medida_cumplimiento_meta": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4253,7 +4253,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_meta_has_entity__medida_cumplimiento_meta": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_metas"
+			        "ConceptualEntity": "fact_metas"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4286,7 +4286,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_meta_has_entity__medida_meta_ingreso": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_metas"
+			        "ConceptualEntity": "fact_metas"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4319,7 +4319,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_entity__medida_femenino": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4352,7 +4352,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_entity__medida_cantidad_femenino": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4385,7 +4385,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_entity__medida_cantidad_contratos": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4418,7 +4418,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_entity__medida_ingresos": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4484,7 +4484,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_id_rechazo": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4517,7 +4517,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_monto_solicitado": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4550,7 +4550,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_monto_reconocido": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4583,7 +4583,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_cantidad": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4616,7 +4616,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_siniestro_has_sk_fecha_siniestro": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_siniestro"
+			        "ConceptualEntity": "fact_registro_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4649,7 +4649,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_cantidad_contrato": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4682,7 +4682,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_cantidad_producto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4715,7 +4715,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_cantidad_cliente": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4748,7 +4748,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_cantidad": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4781,7 +4781,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_monto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4814,7 +4814,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_registro_contrato_has_sk_dim_tiempo_fecha_inicio": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_registro_contrato"
+			        "ConceptualEntity": "fact_registro_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4847,7 +4847,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_meta_has_meta_asegurado": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_metas"
+			        "ConceptualEntity": "fact_metas"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4880,7 +4880,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_meta_has_meta_renovacion": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_metas"
+			        "ConceptualEntity": "fact_metas"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4913,7 +4913,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_meta_has_monto_meta_ingreso": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_metas"
+			        "ConceptualEntity": "fact_metas"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4946,7 +4946,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_meta_has_sk_dim_fecha_inicio_meta": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_metas"
+			        "ConceptualEntity": "fact_metas"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -4979,7 +4979,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_evaluacion_servicio_has_recomienda_amigo": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio"
+			        "ConceptualEntity": "fact_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5012,7 +5012,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_fact_evaluacion_servicio_has_cantidad": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 fact_evaluacion_servicio"
+			        "ConceptualEntity": "fact_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5045,7 +5045,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_has_fecha_completa": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5078,7 +5078,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_has_desc_semestre": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5111,7 +5111,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_has_desc_trimestre": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5144,7 +5144,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_has_desc_me": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5177,7 +5177,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_has_cod_dia": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5210,7 +5210,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_has_cod_me": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5243,7 +5243,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_has_cod_annio": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5276,7 +5276,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_tiempo_has_sk_dim_tiempo": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_tiempo"
+			        "ConceptualEntity": "dim_tiempo"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5309,7 +5309,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_sucursal_has_nb_pais": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal"
+			        "ConceptualEntity": "dim_sucursal"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5342,7 +5342,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_sucursal_has_cod_pais": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal"
+			        "ConceptualEntity": "dim_sucursal"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5375,7 +5375,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_sucursal_has_nb_ciudad": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal"
+			        "ConceptualEntity": "dim_sucursal"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5408,7 +5408,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_sucursal_has_cod_ciudad": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal"
+			        "ConceptualEntity": "dim_sucursal"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5441,7 +5441,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_sucursal_has_nb_sucursal": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal"
+			        "ConceptualEntity": "dim_sucursal"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5474,7 +5474,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_sucursal_has_cod_sucursal": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal"
+			        "ConceptualEntity": "dim_sucursal"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5507,7 +5507,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_sucursal_has_sk_dim_sucursal": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_sucursal"
+			        "ConceptualEntity": "dim_sucursal"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5540,7 +5540,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_siniestro_has_descrip_siniestro": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_siniestro"
+			        "ConceptualEntity": "dim_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5573,7 +5573,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_siniestro_has_nro_siniestro": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_siniestro"
+			        "ConceptualEntity": "dim_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5606,7 +5606,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_siniestro_has_sk_dim_siniestro": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_siniestro"
+			        "ConceptualEntity": "dim_siniestro"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5639,7 +5639,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_producto_has_calificacion": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_producto"
+			        "ConceptualEntity": "dim_producto"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5672,7 +5672,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_producto_has_nb_tipo_producto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_producto"
+			        "ConceptualEntity": "dim_producto"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5705,7 +5705,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_producto_has_cod_tipo_producto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_producto"
+			        "ConceptualEntity": "dim_producto"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5738,7 +5738,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_producto_has_descrip_producto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_producto"
+			        "ConceptualEntity": "dim_producto"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5771,7 +5771,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_producto_has_nb_producto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_producto"
+			        "ConceptualEntity": "dim_producto"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5804,7 +5804,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_producto_has_cod_producto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_producto"
+			        "ConceptualEntity": "dim_producto"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5837,7 +5837,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_producto_has_sk_dim_producto": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_producto"
+			        "ConceptualEntity": "dim_producto"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5870,7 +5870,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_evaluacion_servicio_has_valor_estrella": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+			        "ConceptualEntity": "dim_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5903,7 +5903,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_evaluacion_servicio_has_nb_descrip": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+			        "ConceptualEntity": "dim_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5936,7 +5936,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_evaluacion_servicio_has_cod_evaluacion": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+			        "ConceptualEntity": "dim_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -5969,7 +5969,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_evaluacion_servicio_has_sk_dim_evaluacion": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+			        "ConceptualEntity": "dim_evaluacion_servicio"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6002,7 +6002,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_estado_contrato_has_descrip_estado": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_estado_contrato"
+			        "ConceptualEntity": "dim_estado_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6035,7 +6035,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_estado_contrato_has_cod_estado": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_estado_contrato"
+			        "ConceptualEntity": "dim_estado_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6068,7 +6068,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_estado_contrato_has_sk_dim_estado": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_estado_contrato"
+			        "ConceptualEntity": "dim_estado_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6101,7 +6101,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_contrato_has_descrip_contrato": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_contrato"
+			        "ConceptualEntity": "dim_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6134,7 +6134,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_contrato_has_nro_contrato": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_contrato"
+			        "ConceptualEntity": "dim_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6167,7 +6167,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_contrato_has_sk_dim_contrato": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_contrato"
+			        "ConceptualEntity": "dim_contrato"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6200,7 +6200,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_cliente_has_email": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_cliente"
+			        "ConceptualEntity": "dim_cliente"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6233,7 +6233,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_cliente_has_sexo": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_cliente"
+			        "ConceptualEntity": "dim_cliente"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6266,7 +6266,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_cliente_has_direccion": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_cliente"
+			        "ConceptualEntity": "dim_cliente"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6299,7 +6299,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_cliente_has_telefono": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_cliente"
+			        "ConceptualEntity": "dim_cliente"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6332,7 +6332,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_cliente_has_ci_rif": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_cliente"
+			        "ConceptualEntity": "dim_cliente"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6365,7 +6365,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_cliente_has_nb_cliente": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_cliente"
+			        "ConceptualEntity": "dim_cliente"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6398,7 +6398,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_cliente_has_cod_cliente": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_cliente"
+			        "ConceptualEntity": "dim_cliente"
 			      },
 			      "State": "Generated",
 			      "Roles": {
@@ -6431,7 +6431,7 @@ cultureInfo es-ES
 			    },
 			    "seguro_dw_g30124802_dim_cliente_has_sk_dim_cliente": {
 			      "Binding": {
-			        "ConceptualEntity": "seguro_dw_g30124802 dim_cliente"
+			        "ConceptualEntity": "dim_cliente"
 			      },
 			      "State": "Generated",
 			      "Roles": {

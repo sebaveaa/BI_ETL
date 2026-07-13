@@ -1,4 +1,4 @@
-table 'seguro_dw_g30124802 dim_tiempo'
+table dim_tiempo
 	lineageTag: 4178857e-0633-4ead-89b1-d2f40a21a95b
 
 	column sk_dim_tiempo
@@ -77,7 +77,7 @@ table 'seguro_dw_g30124802 dim_tiempo'
 
 		annotation UnderlyingDateTimeDataType = Date
 
-	partition 'seguro_dw_g30124802 dim_tiempo' = m
+	partition dim_tiempo = m
 		mode: import
 		source =
 				let

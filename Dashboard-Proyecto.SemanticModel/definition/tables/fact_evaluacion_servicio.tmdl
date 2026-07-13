@@ -1,4 +1,4 @@
-table 'seguro_dw_g30124802 fact_evaluacion_servicio'
+table fact_evaluacion_servicio
 	lineageTag: 2d65e4c3-0067-45c4-b042-9671a32b218e
 
 	column sk_dim_cliente
@@ -56,7 +56,7 @@ table 'seguro_dw_g30124802 fact_evaluacion_servicio'
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	partition 'seguro_dw_g30124802 fact_evaluacion_servicio' = m
+	partition fact_evaluacion_servicio = m
 		mode: import
 		source =
 				let

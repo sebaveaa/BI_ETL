@@ -1,11 +1,11 @@
-table 'seguro_dw_g30124802 fact_registro_contrato'
+table fact_registro_contrato
 	lineageTag: 86ab1c75-f686-4973-aa9c-791c90808c10
 
 	measure 'Recuento de sk_dim_estado_contrato para Activo' =
 			
 			CALCULATE(
-				COUNTA('seguro_dw_g30124802 fact_registro_contrato'[sk_dim_estado_contrato]),
-				'seguro_dw_g30124802 dim_estado_contrato'[descrip_estado]
+				COUNTA('fact_registro_contrato'[sk_dim_estado_contrato]),
+				'dim_estado_contrato'[descrip_estado]
 					IN { "Activo" }
 			)
 		formatString: 0
@@ -22,8 +22,8 @@ table 'seguro_dw_g30124802 fact_registro_contrato'
 	measure 'Recuento de sk_dim_estado_contrato para Activo 2' =
 			
 			CALCULATE(
-				COUNTA('seguro_dw_g30124802 fact_registro_contrato'[sk_dim_estado_contrato]),
-				'seguro_dw_g30124802 dim_estado_contrato'[descrip_estado]
+				COUNTA('fact_registro_contrato'[sk_dim_estado_contrato]),
+				'dim_estado_contrato'[descrip_estado]
 					IN { "Activo" }
 			)
 		formatString: 0
@@ -137,7 +137,7 @@ table 'seguro_dw_g30124802 fact_registro_contrato'
 
 		annotation SummarizationSetBy = Automatic
 
-	partition 'seguro_dw_g30124802 fact_registro_contrato' = m
+	partition fact_registro_contrato = m
 		mode: import
 		source =
 				let

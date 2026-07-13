@@ -1,4 +1,4 @@
-table 'seguro_dw_g30124802 dim_producto'
+table dim_producto
 	lineageTag: c4093801-1070-4021-a171-49b8f4e57b07
 
 	column sk_dim_producto
@@ -59,7 +59,7 @@ table 'seguro_dw_g30124802 dim_producto'
 
 		annotation SummarizationSetBy = Automatic
 
-	partition 'seguro_dw_g30124802 dim_producto' = m
+	partition dim_producto = m
 		mode: import
 		source =
 				let

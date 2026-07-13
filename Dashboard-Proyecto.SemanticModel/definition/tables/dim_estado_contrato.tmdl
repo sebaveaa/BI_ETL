@@ -1,4 +1,4 @@
-table 'seguro_dw_g30124802 dim_estado_contrato'
+table dim_estado_contrato
 	lineageTag: 89a83d3c-4784-459a-9913-615496c1b203
 
 	column sk_dim_estado
@@ -26,7 +26,7 @@ table 'seguro_dw_g30124802 dim_estado_contrato'
 
 		annotation SummarizationSetBy = Automatic
 
-	partition 'seguro_dw_g30124802 dim_estado_contrato' = m
+	partition dim_estado_contrato = m
 		mode: import
 		source =
 				let

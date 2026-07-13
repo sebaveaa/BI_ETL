@@ -20,7 +20,7 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "seguro_dw_g30124802 dim_evaluacion_servicio"
+                      "Entity": "dim_evaluacion_servicio"
                     }
                   },
                   "Property": "nb_descrip"
@@ -39,7 +39,7 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "seguro_dw_g30124802 dim_producto"
+                      "Entity": "dim_producto"
                     }
                   },
                   "Property": "nb_producto"
@@ -61,7 +61,7 @@
                     "Column": {
                       "Expression": {
                         "SourceRef": {
-                          "Entity": "seguro_dw_g30124802 fact_evaluacion_servicio"
+                          "Entity": "fact_evaluacion_servicio"
                         }
                       },
                       "Property": "cantidad"
@@ -83,7 +83,7 @@
               "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "seguro_dw_g30124802 dim_producto"
+                    "Entity": "dim_producto"
                   }
                 },
                 "Property": "nb_producto"
@@ -110,7 +110,7 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "seguro_dw_g30124802 dim_producto"
+                      "Entity": "dim_producto"
                     }
                   },
                   "Property": "nb_producto"

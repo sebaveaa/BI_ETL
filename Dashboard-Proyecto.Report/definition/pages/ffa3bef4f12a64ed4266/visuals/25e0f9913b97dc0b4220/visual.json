@@ -20,7 +20,7 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "seguro_dw_g30124802 dim_siniestro"
+                      "Entity": "dim_siniestro"
                     }
                   },
                   "Property": "descrip_siniestro"

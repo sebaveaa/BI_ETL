@@ -20,7 +20,7 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "seguro_dw_g30124802 dim_estado_contrato"
+                      "Entity": "dim_estado_contrato"
                     }
                   },
                   "Property": "descrip_estado"
