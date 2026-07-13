@@ -48,6 +48,18 @@ table _Medidas
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
+	measure 'Matriz Inteligente' = ```
+			
+			IF(
+			    ISINSCOPE(dim_evaluacion_servicio[nb_descrip]), 
+			    COUNTROWS(fact_evaluacion_servicio),   // Si estoy en la columna Malo/Bueno, devuelvo la CANTIDAD
+			    [Promedio Estrellas]                   // Si no estoy ahí (es decir, estoy en el TOTAL), devuelvo el PROMEDIO
+			)
+			```
+		lineageTag: 7161c8ef-8618-4d25-a949-faa6820d58f0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column Columna1
 		dataType: string
 		lineageTag: a126765c-e707-4b26-bfac-0d1831cca1a9

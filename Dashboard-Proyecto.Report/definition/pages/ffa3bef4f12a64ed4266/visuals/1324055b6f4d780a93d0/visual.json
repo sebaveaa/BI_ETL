@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "1324055b6f4d780a93d0",
   "position": {
-    "x": 752.85714285714289,
-    "y": 281.42857142857144,
-    "z": 6000,
-    "height": 354.28571428571433,
-    "width": 510.00000000000006,
-    "tabOrder": 6000
+    "x": 748,
+    "y": 313,
+    "z": 5000,
+    "height": 323,
+    "width": 511,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -89,7 +89,7 @@
                 "Property": "nb_producto"
               }
             },
-            "direction": "Ascending"
+            "direction": "Descending"
           }
         ]
       }
@@ -136,6 +136,81 @@
         }
       }
     ],
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "FillRule": {
+                      "Input": {
+                        "Aggregation": {
+                          "Expression": {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "fact_evaluacion_servicio"
+                                }
+                              },
+                              "Property": "cantidad"
+                            }
+                          },
+                          "Function": 0
+                        }
+                      },
+                      "FillRule": {
+                        "linearGradient3": {
+                          "min": {
+                            "color": {
+                              "Literal": {
+                                "Value": "'#FFFFFF'"
+                              }
+                            }
+                          },
+                          "mid": {
+                            "color": {
+                              "Literal": {
+                                "Value": "'#f5d999'"
+                              }
+                            }
+                          },
+                          "max": {
+                            "color": {
+                              "Literal": {
+                                "Value": "'#d36333'"
+                              }
+                            }
+                          },
+                          "nullColoringStrategy": {
+                            "strategy": {
+                              "Literal": {
+                                "Value": "'asZero'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "Sum(seguro_dw_g30124802 fact_evaluacion_servicio.cantidad)"
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
       "title": [
         {

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "14b1c286634808dcb777",
   "position": {
-    "x": 30.000000000000004,
-    "y": 15.714285714285715,
-    "z": 5000,
-    "height": 124.28571428571429,
-    "width": 541.42857142857144,
-    "tabOrder": 5000
+    "x": 30,
+    "y": 16,
+    "z": 4000,
+    "height": 124,
+    "width": 701,
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -104,7 +104,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "2D"
+                  "Value": "11D"
                 }
               }
             }
@@ -113,5 +113,37 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "9334c6e89b19d3084f73",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Cantidad Siniestros"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "5d0ba620855135a9e52e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Monto Reconocido"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

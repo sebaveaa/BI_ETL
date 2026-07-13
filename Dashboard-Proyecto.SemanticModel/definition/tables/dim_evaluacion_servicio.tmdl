@@ -16,6 +16,8 @@ table dim_evaluacion_servicio
 		summarizeBy: none
 		sourceColumn: cod_evaluacion
 
+		changedProperty = SortByColumn
+
 		annotation SummarizationSetBy = Automatic
 
 	column nb_descrip
@@ -23,6 +25,9 @@ table dim_evaluacion_servicio
 		lineageTag: 11c641b1-56af-464e-8c3e-39376c29b88c
 		summarizeBy: none
 		sourceColumn: nb_descrip
+		sortByColumn: cod_evaluacion
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 
