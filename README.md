@@ -13,13 +13,13 @@ Solución de inteligencia de negocio local: **PostgreSQL** (fuente + DW) →
 BI/
 ├── 01_fuente/
 │   ├── 01_ddl_seguro_g30124802.sql   # DDL BD fuente
-│   └── 02_generar_datos.py           # Faker -> puebla fuente + genera metas.xlsx
+│   ├── 02_generar_datos.py           # Faker -> puebla fuente + genera metas.xlsx
+│   └── metas.xlsx                    # (fuente de datos extra en Excel)
 ├── 02_dw/
 │   └── 01_ddl_seguro_dw_g30124802.sql # DDL DW (8 dims + 4 facts)
 ├── 03_etl/
 │   ├── etl.py                        # ETL extract-transform-load
-│   ├── etl_notebook.ipynb            # notebook con logs/evidencia (defensa)
-│   └── metas.xlsx                    # (lo genera 02_generar_datos.py)
+│   └── etl_notebook.ipynb            # notebook con logs/evidencia (defensa)
 ├── 04_dashboard/
 │   ├── GUIA_POWERBI.md               # cómo armar el dashboard + medidas DAX
 │   ├── indicadores_referencia.sql    # los 8 indicadores en SQL (validación)
@@ -51,7 +51,7 @@ BI/
 # 1) Crear la BD fuente (schema + tablas)
 psql -U postgres -d postgres -f 01_fuente/01_ddl_seguro_g30124802.sql
 
-# 2) Poblar la fuente y generar 03_etl/metas.xlsx
+# 2) Poblar la fuente y generar 01_fuente/metas.xlsx
 python 01_fuente/02_generar_datos.py
 
 # 3) Crear el DW (schema + dims + facts)
@@ -84,7 +84,7 @@ pg_dump -U postgres -d postgres -n seguro_dw_g30124802 -f entregables/seguro_dw_
 - [ ] `entregables/seguro_g30124802_full.sql` — fuente (estructura + datos)
 - [ ] Captura de pantalla de la fuente implementada en pgAdmin
 - [ ] `entregables/seguro_dw_g30124802_full.sql` — DW (estructura + datos)
-- [ ] `03_etl/etl.py` + `etl_notebook.ipynb` + `metas.xlsx` — repositorio ETL
+- [ ] `03_etl/etl.py` + `etl_notebook.ipynb` + `01_fuente/metas.xlsx` — repositorio ETL
 - [ ] `04_dashboard/seguros_altavista.pbix` — dashboard con los 8 indicadores
 - [ ] Todos los integrantes listos para la defensa (13 de julio 2026)
 

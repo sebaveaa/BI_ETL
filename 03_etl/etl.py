@@ -32,7 +32,7 @@ CONFIG = {
 SRC = "seguro_g30124802"        # schema fuente
 DW  = "seguro_dw_g30124802"     # schema DW
 
-RUTA_METAS = os.path.join(os.path.dirname(__file__), "metas.xlsx")
+RUTA_METAS = os.path.join(os.path.dirname(__file__), "..", "01_fuente", "metas.xlsx")
 
 MESES = ["", "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio",
          "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"]

@@ -50,7 +50,7 @@ random.seed(30124802)
 fake = Faker("es")
 Faker.seed(30124802)
 
-ruta_metas = os.path.join(os.path.dirname(__file__), "..", "03_etl", "metas.xlsx")
+ruta_metas = os.path.join(os.path.dirname(__file__), "metas.xlsx")
 
 
 # ---------------------------------------------------------------------------
